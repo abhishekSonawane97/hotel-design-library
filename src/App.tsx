@@ -34,7 +34,6 @@ function App() {
   const [activeCategory, setActiveCategory] = useState("destination");
   const [activeSubcategory, setActiveSubcategory] = useState("all");
   const [query, setQuery] = useState("");
-  const [showAll, setShowAll] = useState(false);
 
   const selected = categories.find((category) => category.id === activeCategory) ?? categories[0];
   const filteredCategories = useMemo(() => categories.filter((category) =>
@@ -45,7 +44,6 @@ function App() {
   const selectCategory = (id: string) => {
     setActiveCategory(id);
     setActiveSubcategory("all");
-    setShowAll(false);
   };
 
   const visibleSubcategories = activeSubcategory === "all"
