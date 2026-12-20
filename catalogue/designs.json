@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "destination",
+      "name": "Destination & Landscape",
+      "description": "Properties where the surrounding destination is a major part of the guest experience.",
+      "subcategories": [
+        { "id": "beach-seaside", "name": "Beach & Seaside Resorts" },
+        { "id": "island-tropical", "name": "Island & Tropical Resorts" },
+        { "id": "mountain-hill", "name": "Mountain & Hill Resorts" },
+        { "id": "lakeside-riverside", "name": "Lakeside & Riverside Resorts" },
+        { "id": "desert-wilderness", "name": "Desert & Wilderness Resorts" }
+      ],
+      "designs": []
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Adventure",
+      "description": "Properties built around nature, exploration and outdoor experiences.",
+      "subcategories": [
+        { "id": "jungle-safari", "name": "Jungle & Wildlife Safari Lodges" },
+        { "id": "forest-retreats", "name": "Forest Retreats" },
+        { "id": "eco-resorts", "name": "Eco Resorts" },
+        { "id": "adventure-outdoor", "name": "Adventure & Outdoor Stays" },
+        { "id": "farm-village", "name": "Farm & Village Stays" }
+      ],
+      "designs": []
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage & Culture",
+      "description": "Properties where history, architecture and local identity are central.",
+      "subcategories": [
+        { "id": "palace-royal", "name": "Palace & Royal Heritage Hotels" },
+        { "id": "fort-historical", "name": "Fort & Historical Stays" },
+        { "id": "traditional-indian", "name": "Traditional Indian Architecture" },
+        { "id": "cultural-ethnic", "name": "Cultural & Ethnic Resorts" },
+        { "id": "colonial-vintage", "name": "Colonial & Vintage Boutique Hotels" }
+      ],
+      "designs": []
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury & Wellness",
+      "description": "Properties selling premium experiences, relaxation and exclusivity.",
+      "subcategories": [
+        { "id": "ultra-luxury", "name": "Ultra-Luxury Resorts" },
+        { "id": "spa-wellness", "name": "Spa & Wellness Retreats" },
+        { "id": "private-villas", "name": "Private Villas & Pool Resorts" },
+        { "id": "romantic-honeymoon", "name": "Romantic & Honeymoon Resorts" },
+        { "id": "premium-lifestyle", "name": "Premium Lifestyle Resorts" }
+      ],
+      "designs": []
+    },
+    {
+      "id": "city",
+      "name": "City & Business",
+      "description": "Urban properties focused on accommodation, convenience and business travel.",
+      "subcategories": [
+        { "id": "business-corporate", "name": "Business & Corporate Hotels" },
+        { "id": "city-boutique", "name": "City Boutique Hotels" },
+        { "id": "airport-transit", "name": "Airport & Transit Hotels" },
+        { "id": "convention-mice", "name": "Convention & MICE Hotels" },
+        { "id": "extended-stay", "name": "Extended-Stay Hotels" }
+      ],
+      "designs": []
+    },
+    {
+      "id": "leisure",
+      "name": "Leisure & Experiential",
+      "description": "Properties where activities, entertainment and social experiences are the main selling points.",
+      "subcategories": [
+        { "id": "family-theme", "name": "Family & Theme Resorts" },
+        { "id": "golf-sports", "name": "Golf & Sports Resorts" },
+        { "id": "waterpark", "name": "Waterpark Resorts" },
+        { "id": "wedding-events", "name": "Wedding & Event Destinations" },
+        { "id": "glamping-unique", "name": "Glamping & Unique Stays" }
+      ],
+      "designs": []
+    }
+  ],
+  "crossCategoryTags": {
+    "positioning": ["luxury", "premium", "boutique", "midscale", "budget"],
+    "audience": ["family", "couples", "corporate", "groups", "wedding", "adults-only"],
+    "experiences": ["spa", "wellness", "dining", "adventure", "golf", "water-sports", "meetings", "events", "pet-friendly"],
+    "setting": ["beachfront", "hilltop", "waterfront", "rural", "urban", "remote"]
+  }
+}
