@@ -1,0 +1,124 @@
+name: Deploy website to GitHub Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      website_folder:
+        description: Repository folder containing the website's index.html
+        required: true
+        type: string
+        default: destination-landscape/beach-seaside-resorts/beach-resort-01
+  push:
+    branches:
+      - main
+    paths:
+      - 'master-catalogue/**'
+      - 'destination-landscape/**'
+      - '.github/workflows/deploy-website.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      preview_url: ${{ steps.preview.outputs.preview_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Resolve and validate selected website
+        id: site
+        shell: bash
+        env:
+          REQUESTED_FOLDER: ${{ inputs.website_folder }}
+        run: |
+          set -euo pipefail
+          website_folder="${REQUESTED_FOLDER:-destination-landscape/beach-seaside-resorts/beach-resort-01}"
+          website_folder="${website_folder%/}"
+
+          case "$website_folder" in
+            ""|/*|*..*|*//*|.github*|.git*|master-catalogue|master-catalogue/*)
+              echo "Invalid website folder: $website_folder" >&2
+              exit 1
+              ;;
+          esac
+          if [[ ! -f "$website_folder/index.html" ]]; then
+            echo "No index.html found in $website_folder" >&2
+            exit 1
+          fi
+
+          echo "folder=$website_folder" >> "$GITHUB_OUTPUT"
+          echo "Selected website: $website_folder"
+
+      - name: Prepare static website library
+        shell: bash
+        env:
+          SELECTED_FOLDER: ${{ steps.site.outputs.folder }}
+        run: |
+          set -euo pipefail
+          pages_root="$RUNNER_TEMP/pages"
+          mkdir -p "$pages_root"
+
+          rsync -a --exclude='BUILD_PROMPT.md' master-catalogue/ "$pages_root/master-catalogue/"
+
+          while IFS= read -r -d '' index_file; do
+            site_folder="${index_file%/index.html}"
+            rsync -a --prune-empty-dirs \
+              --include='*/' \
+              --include='*.html' \
+              --include='*.css' \
+              --include='*.js' \
+              --include='*.xml' \
+              --include='*.json' \
+              --include='*.webmanifest' \
+              --include='*.ico' \
+              --include='robots.txt' \
+              --include='llms.txt' \
+              --include='photo-credits.txt' \
+              --include='assets/***' \
+              --exclude='*' \
+              "$site_folder/" "$pages_root/$site_folder/"
+          done < <(find . -type f -name index.html \
+            -not -path './.git/*' \
+            -not -path './.github/*' \
+            -not -path './master-catalogue/*' \
+            -not -path '*/.hallmark/*' \
+            -print0)
+
+          test -f "$pages_root/$SELECTED_FOLDER/index.html"
+          echo "Prepared selected website at $pages_root/$SELECTED_FOLDER"
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Set selected website preview URL
+        id: preview
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+          WEBSITE_FOLDER: ${{ steps.site.outputs.folder }}
+        run: echo "preview_url=$PAGES_BASE_URL/$WEBSITE_FOLDER/" >> "$GITHUB_OUTPUT"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/pages
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ needs.build.outputs.preview_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
