@@ -71,6 +71,7 @@ jobs:
 
           while IFS= read -r -d '' index_file; do
             site_folder="${index_file%/index.html}"
+            mkdir -p "$pages_root/$site_folder"
             rsync -a --prune-empty-dirs \
               --include='*/' \
               --include='*.html' \
