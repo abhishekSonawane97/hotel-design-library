@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17352f">
+  <title>Contact | Serein Coast</title>
+  <meta name="description" content="Send a note about your stay, a room, or a moment by the sea at Serein Coast.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/shore-mark.svg">
+  <link rel="stylesheet" href="css/style.css?v=contact-map-clear-2">
+  <script>document.documentElement.classList.add("js");</script>
+  <script defer src="js/site.js"></script>
+</head>
+<body class="contact-page">
+  <header class="site-header over-hero contact-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Serein Coast home"><svg class="brand-symbol" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 28h32M13 25a11 11 0 0 1 22 0M24 8v4M10 14l4 4M38 14l-4 4M8 34c5 0 5-3 10-3s5 3 10 3 5-3 12-3M12 39c4 0 5-2 9-2s5 2 9 2 5-2 8-2"/></svg><span>Serein Coast</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+      <nav id="main-nav" aria-label="Main navigation"><a href="rooms.html">Rooms</a><a href="experiences.html">Experiences</a><a href="story.html">About</a><a href="offers.html">Offers</a><a href="gallery.html">Gallery</a><a href="contact.html" aria-current="page">Contact</a><button class="nav-plan" type="button" data-plan>Plan a stay</button></nav>
+    </div>
+  </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="contact-map-hero" aria-labelledby="contact-title">
+      <iframe class="contact-map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d150266.6580010648!2d73.64429025854051!3d15.71505459039531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbffa07b615d213%3A0xa03b3c2e0a275ac9!2sMochemad%20Beach!5e1!3m2!1sen!2sin!4v1797837784198!5m2!1sen!2sin" title="Google Maps location at Mochemad Beach" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="wrap contact-map-copy"><h1 id="contact-title" class="visually-hidden">Contact Serein Coast</h1><a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=15.71505459039531%2C73.64429025854051" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></div>
+    </section>
+    <div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav></div>
+    <section class="contact-section wrap" aria-labelledby="contact-heading">
+      <div class="contact-intro">
+        <h2 id="contact-heading">Let’s talk about your stay.</h2>
+        <p>Ask about a room, a moment by the water, or the small details that help you feel at home.</p>
+        <div class="contact-explore"><a href="rooms.html">Find your room <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="experiences.html">Explore the coast <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+        <div class="contact-channels" aria-label="Contact and social link placeholders">
+          <section><h3>Contact</h3><dl><div><dt>Phone</dt><dd>To be confirmed</dd></div><div><dt>Email</dt><dd>To be confirmed</dd></div><div><dt>WhatsApp</dt><dd>To be confirmed</dd></div></dl></section>
+          <section><h3>Follow along</h3><dl><div><dt>Instagram</dt><dd>Profile to be confirmed</dd></div><div><dt>Facebook</dt><dd>Page to be confirmed</dd></div></dl></section>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form id="contact-form" class="contact-form">
+          <div class="contact-fields">
+            <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+            <label>What are you curious about?<select name="interest"><option value="A stay">A stay</option><option value="A room">A room</option><option value="An experience">An experience</option><option value="Something else">Something else</option></select></label>
+            <label>When are you thinking of coming?<span class="contact-optional">Optional</span><input type="date" name="arrival"></label>
+            <label class="contact-message-field">Your message<textarea name="message" rows="5" required placeholder="Tell us a little about what you have in mind."></textarea></label>
+          </div>
+          <button class="plain-button contact-submit" type="submit">Prepare my enquiry <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          <p class="contact-form-note">This concept form prepares a message on your device. It does not send an enquiry.</p>
+        </form>
+        <section id="contact-result" class="contact-result" hidden aria-live="polite">
+          <h3 id="contact-result-title" tabindex="-1">Your note is ready.</h3>
+          <p>Review the message, then copy it to share when a contact channel is available.</p>
+          <label class="contact-message-label" for="contact-message">Prepared enquiry</label>
+          <textarea id="contact-message" rows="9" readonly aria-label="Your prepared enquiry message"></textarea>
+          <div class="contact-result-actions"><button class="button dark-button" id="copy-enquiry" type="button">Copy message <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button><button class="plain-button" id="edit-enquiry" type="button">Edit note</button></div>
+          <p id="contact-copy-status" class="contact-copy-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+    <section class="contact-closing" aria-labelledby="contact-closing-title">
+      <div class="wrap contact-closing-inner"><svg viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M12 45h48M18 40a18 18 0 0 1 36 0M36 12v7M17 21l5 6M55 21l-5 6M14 54c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4"/></svg><h2 id="contact-closing-title">Until then, the sea is here.</h2><button class="button light-button" type="button" data-plan>Plan your stay <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+    </section>
+  </main>
+  <footer class="site-footer contact-footer">
+    <div class="footer-inner wrap"><div><a class="brand" href="index.html" aria-label="Serein Coast home"><svg class="brand-symbol" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 28h32M13 25a11 11 0 0 1 22 0M24 8v4M10 14l4 4M38 14l-4 4M8 34c5 0 5-3 10-3s5 3 10 3 5-3 12-3M12 39c4 0 5-2 9-2s5 2 9 2 5-2 8-2"/></svg><span>Serein Coast</span></a><p>A coastal resort design concept.</p><div class="footer-socials" aria-label="Social media placeholder links">
+ <a class="footer-social-link social-instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (placeholder link)" title="Instagram (placeholder link)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5.1"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.75" cy="6.35" r="1" fill="currentColor" stroke="none"/></svg></a>
+ <a class="footer-social-link social-facebook" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (placeholder link)" title="Facebook (placeholder link)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.35 21v-8.22h2.77l.42-3.2h-3.19V7.54c0-.93.26-1.56 1.6-1.56h1.71V3.12A22.8 22.8 0 0 0 14.17 3c-2.47 0-4.16 1.5-4.16 4.26v2.32H7.22v3.2h2.79V21h3.34Z" fill="currentColor" stroke="none"/></svg></a>
+ <a class="footer-social-link social-youtube" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (placeholder link)" title="YouTube (placeholder link)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 7.1a2.7 2.7 0 0 0-1.9-1.9C17.62 4.75 12 4.75 12 4.75s-5.62 0-7.3.45a2.7 2.7 0 0 0-1.9 1.9A28 28 0 0 0 2.35 12a28 28 0 0 0 .45 4.9 2.7 2.7 0 0 0 1.9 1.9c1.68.45 7.3.45 7.3.45s5.62 0 7.3-.45a2.7 2.7 0 0 0 1.9-1.9 28 28 0 0 0 .45-4.9 28 28 0 0 0-.45-4.9Z"/><path d="m10 15.2 5.1-3.2L10 8.8v6.4Z" fill="currentColor" stroke="none"/></svg></a>
+ </div></div><nav aria-label="Footer navigation"><a href="rooms.html">Rooms</a><a href="experiences.html">Experiences</a><a href="story.html">About</a><a href="offers.html">Offers</a><a href="gallery.html">Gallery</a><a href="contact.html" aria-current="page">Contact</a><a href="credits.html">Photo credits</a><a href="sitemap.html">Site map</a></nav></div>
+    <div class="footer-note wrap">Serein Coast is a fictional website concept. Phone, email, WhatsApp and social details are placeholders; messages are not sent from this preview.</div>
+  </footer>
+  <dialog id="plan-dialog" class="plan-dialog" aria-labelledby="plan-title"><div class="dialog-inner">
+    <div class="dialog-heading"><h2 id="plan-title">Plan your stay</h2><button type="button" class="close-button" data-close aria-label="Close stay planner">×</button></div>
+    <form id="plan-form"><div class="form-row"><label>Arrival<input type="date" name="arrival" required></label><label>Departure<input type="date" name="departure" required></label></div>
+      <div class="form-row"><label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><label>Room preference<select name="room"><option value="Any room">Any room</option><option>Coastal Room</option><option>Ocean Room</option><option>Garden Suite</option></select></label></div>
+      <p id="plan-error" class="form-error" role="alert"></p><button class="button dark-button" type="submit">Create stay plan</button>
+    </form>
+    <section id="plan-result" hidden aria-live="polite"><h3>Your stay plan</h3><p id="plan-summary"></p><button class="button dark-button" id="download-plan" type="button">Download summary</button><button class="plain-button" id="edit-plan" type="button">Edit details</button></section>
+  </div></dialog>
+</body>
+</html>

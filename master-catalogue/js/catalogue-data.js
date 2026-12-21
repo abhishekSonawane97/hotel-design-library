@@ -98,5 +98,17 @@ window.STAYFORM_CATALOGUE = {
   // { id: 'unique-id', name: 'Design name', categoryId: 'destination',
   //   subcategoryId: 'beach', previewImage: 'assets/images/design.webp',
   //   previewUrl: '', liveUrl: '', tags: ['Beachfront'], status: 'concept' }
-  designs: []
+  designs: [
+    {
+      id: 'serein-coast',
+      name: 'Serein Coast',
+      categoryId: 'destination',
+      subcategoryId: 'beach',
+      previewImage: '../destination-landscape/beach-seaside-resorts/beach-resort-01/assets/images/evening-coast.webp',
+      previewUrl: 'https://abhisheksonawane97.github.io/hotel-design-library/destination-landscape/beach-seaside-resorts/beach-resort-01/',
+      liveUrl: 'https://abhisheksonawane97.github.io/hotel-design-library/destination-landscape/beach-seaside-resorts/beach-resort-01/',
+      tags: ['Coastal', 'Beachfront', 'Editorial'],
+      status: 'live'
+    }
+  ]
 };
