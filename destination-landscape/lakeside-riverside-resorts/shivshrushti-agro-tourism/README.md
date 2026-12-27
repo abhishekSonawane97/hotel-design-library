@@ -87,3 +87,15 @@ locally in `assets/shivshrushti-official-logo.png`.
 ## Technical SEO
 
 See [SEO-IMPLEMENTATION.md](SEO-IMPLEMENTATION.md) for validation results, deployment requirements and regeneration commands.
+
+## Traveller Stories
+
+The homepage collection is generated from `content/traveller-stories.json`.
+Add verified YouTube IDs, titles, creators, thumbnail URLs, local thumbnail
+paths, descriptions, categories and watch URLs there. Set `featured` to
+prioritise a story. Store optimized thumbnail images in
+`assets/traveller-stories/`, then run
+`python3 scripts/build-traveller-stories.py` from the site directory.
+The player is created only after a visitor selects Play. Changing stories or
+closing the player removes the iframe. Video availability and embedding remain
+subject to YouTube and the creator's settings.
