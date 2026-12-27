@@ -83,3 +83,7 @@ The phone and address come from the official contact page, the WhatsApp number f
 The header, footer and favicon use the logo published by Shivshrushti on its
 [official website](https://shivshrushtiagro.com/). The original PNG is stored
 locally in `assets/shivshrushti-official-logo.png`.
+
+## Technical SEO
+
+See [SEO-IMPLEMENTATION.md](SEO-IMPLEMENTATION.md) for validation results, deployment requirements and regeneration commands.

@@ -1,0 +1,86 @@
+{
+  "cottage-room.webp": [
+    {
+      "file": "cottage-room-640.webp",
+      "width": 640
+    },
+    {
+      "file": "cottage-room-960.webp",
+      "width": 960
+    }
+  ],
+  "deluxe-balcony.webp": [
+    {
+      "file": "deluxe-balcony-640.webp",
+      "width": 640
+    },
+    {
+      "file": "deluxe-balcony-960.webp",
+      "width": 960
+    }
+  ],
+  "deluxe-main.webp": [
+    {
+      "file": "deluxe-main-640.webp",
+      "width": 640
+    },
+    {
+      "file": "deluxe-main-960.webp",
+      "width": 960
+    }
+  ],
+  "lake-opt.webp": [
+    {
+      "file": "lake-opt-640.webp",
+      "width": 640
+    },
+    {
+      "file": "lake-opt-960.webp",
+      "width": 960
+    },
+    {
+      "file": "lake-opt-1440.webp",
+      "width": 1440
+    }
+  ],
+  "offer-paddle.webp": [
+    {
+      "file": "offer-paddle-640.webp",
+      "width": 640
+    }
+  ],
+  "room-view-opt.webp": [
+    {
+      "file": "room-view-opt-640.webp",
+      "width": 640
+    },
+    {
+      "file": "room-view-opt-960.webp",
+      "width": 960
+    }
+  ],
+  "sahyadri.webp": [
+    {
+      "file": "sahyadri-640.webp",
+      "width": 640
+    },
+    {
+      "file": "sahyadri-960.webp",
+      "width": 960
+    },
+    {
+      "file": "sahyadri-1440.webp",
+      "width": 1440
+    },
+    {
+      "file": "sahyadri-1920.webp",
+      "width": 1920
+    }
+  ],
+  "view-opt.webp": [
+    {
+      "file": "view-opt-640.webp",
+      "width": 640
+    }
+  ]
+}

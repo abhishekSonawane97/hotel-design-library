@@ -27,7 +27,7 @@
   const note = room.bookingName !== room.name ? `<p class="booking-name">Listed as ${escape(room.bookingName)} on the property booking site.</p>` : "";
   const whatsapp = "https://wa.me/919423359776?text=" + encodeURIComponent("Hello Shivshrushti, I would like to enquire about the " + room.name + ".");
   const packageWhatsapp = "https://wa.me/919423359776?text=" + encodeURIComponent("Hello Shivshrushti, please share the current packages for the " + room.name + ".");
-  main.innerHTML = `
+  if (!main.querySelector(".room-hero")) main.innerHTML = `
     <section class="room-hero" aria-label="${escape(room.name)} photographs" aria-roledescription="carousel">
       <div class="room-slides">${heroSlides}</div><div class="room-hero-shade"></div>
       <div class="room-hero-content">

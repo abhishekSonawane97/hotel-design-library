@@ -168,3 +168,7 @@ for a in articles:
 # Keep browser search data separate from the static presentation.
 search=[{k:a[k] for k in ('slug','title','category','tags','excerpt','minutes')} for a in articles]
 (root/'js/journal-data.js').write_text('window.JOURNAL_ARTICLES = '+json.dumps(search,ensure_ascii=False)+';\n')
+
+# Keep the generated journal pages consistent with the site-wide SEO configuration.
+import subprocess, sys
+subprocess.run([sys.executable, str(root/'scripts/build-seo.py')], check=True)
