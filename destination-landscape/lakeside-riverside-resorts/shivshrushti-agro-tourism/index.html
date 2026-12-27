@@ -11,6 +11,7 @@
   <link rel="preload" href="assets/images/sahyadri.webp" as="image">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/landscape.css">
   <script src="js/content.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
@@ -93,16 +94,37 @@
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="hero-images" aria-hidden="true">
       <img class="hero-image active" src="assets/images/sahyadri.webp" alt="" fetchpriority="high">
-      <img class="hero-image" src="assets/images/lake-opt.webp" alt="">
-      <img class="hero-image" src="assets/images/room-view-opt.webp" alt="">
+      <img class="hero-image" src="assets/images/lake-opt.webp" alt="" decoding="async">
+      <img class="hero-image" src="assets/images/room-view-opt.webp" alt="" decoding="async">
     </div>
-    <div class="hero-shade"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-foreground" aria-hidden="true">
+      <svg viewBox="0 0 320 420" preserveAspectRatio="xMidYMax meet">
+        <g fill="#142d21" stroke="#284333" stroke-width="1.2">
+          <path d="M224 420Q207 281 132 177Q205 267 242 420Z"/>
+          <path d="M237 407Q233 315 294 232Q262 319 248 418Z"/>
+          <path d="M185 265Q113 252 91 180Q158 186 185 265Z"/>
+          <path d="M163 219Q108 206 91 138Q143 152 163 219Z"/>
+          <path d="M139 181Q97 166 83 108Q127 119 139 181Z"/>
+          <path d="M181 247Q177 191 217 152Q220 213 181 247Z"/>
+          <path d="M201 300Q184 242 233 196Q239 254 201 300Z"/>
+          <path d="M210 331Q144 319 116 260Q179 261 210 331Z"/>
+          <path d="M222 365Q153 358 121 305Q181 302 222 365Z"/>
+          <path d="M246 365Q260 299 314 280Q296 344 246 365Z"/>
+          <path d="M262 322Q264 265 305 229Q305 281 262 322Z"/>
+        </g>
+        <g fill="none" stroke="#6c8055" stroke-width="1" opacity=".5">
+          <path d="M96 186l86 73m-87-114 66 70m-73-99 48 62m47 65 30-84m-11 134 28-89m-107 65 84 57m-80-16 91 54m31-5 61-72m-45 27 42-77"/>
+        </g>
+      </svg>
+    </div>
     <div class="hero-content wrap">
-      <h1 id="hero-title">Where the mountains<br>meet the stillness<br>of the lake.</h1>
-      <p class="hero-copy">Find your pause in nature at Shivshrushti Agro Tourism.</p>
+      <p class="hero-kicker"><span class="kicker-line"></span> A lakeside retreat in Tapola</p>
+      <h1 id="hero-title">Where the hills<br>meet the lake.</h1>
+      <p class="hero-copy">Discover Shivshrushti Agro Tourism, in the heart of the Sahyadris.</p>
       <div class="hero-actions">
-        <button class="button button-gold" data-book>Discover your stay <span aria-hidden="true">↗</span></button>
-        <a class="hero-link" href="#experiences">Explore the experience <span aria-hidden="true">↓</span></a>
+        <button class="button button-gold" data-book>Book your stay <span aria-hidden="true">↗</span></button>
+        <a class="hero-link" href="#introduction">Explore the landscape <span aria-hidden="true">↓</span></a>
       </div>
     </div>
     <div class="hero-bottom wrap">
@@ -110,15 +132,17 @@
       <div class="scene-controls" aria-label="Landscape slideshow">
         <span id="scene-caption">Hills and cloud</span>
         <span class="scene-count" id="scene-count" aria-live="polite">01 / 03</span>
-        <button id="scene-prev" class="round-button" aria-label="Previous landscape"><svg class="arrow-icon" viewBox="0 0 19 16" aria-hidden="true"><path d="M16 8H3m0 0 5-5M3 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button id="scene-next" class="round-button" aria-label="Next landscape"><svg class="arrow-icon" viewBox="0 0 19 16" aria-hidden="true"><path d="M3 8h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button id="scene-prev" class="round-button" aria-label="Previous landscape">←</button>
+        <button id="scene-next" class="round-button" aria-label="Next landscape">→</button>
       </div>
     </div>
+    <svg class="hero-edge" viewBox="0 0 1440 65" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38Q170 55 310 38T590 41Q730 58 850 34T1110 22Q1270 38 1440 4V65H0Z"/></svg>
   </section>
-  <section class="intro section-pad" id="introduction" aria-label="The retreat">
+  <section class="intro section-pad" id="introduction" aria-labelledby="intro-title">
     <div class="wrap intro-grid">
       <div class="intro-copy">
-        <h2>Some places are<br>meant to be felt.</h2>
+        <p class="section-label"><span>01</span> Arrival in Tapola</p>
+        <h2 id="intro-title">A slower way<br>to arrive.</h2>
         <p>Set among the hills of Tapola, Shivshrushti is a lakeside retreat for slower mornings, open skies and time together.</p>
         <a class="text-link" href="#landscape">Discover the landscape <span aria-hidden="true">↗</span></a>
       </div>
@@ -129,67 +153,74 @@
       <svg class="intro-botanical" aria-hidden="true"><use href="#botanical"></use></svg>
     </div>
   </section>
-  <section class="landscape" id="landscape">
+  <section class="landscape" id="landscape" aria-labelledby="landscape-title">
     <div class="landscape-image">
       <img src="assets/images/lake-opt.webp" alt="Shivsagar Lake framed by green hills" loading="lazy">
       <div class="landscape-shade"></div>
       <div class="landscape-copy wrap">
-        <h2>Surrounded by<br>the extraordinary.</h2>
+        <p class="section-label light"><span>02 / 03</span> Mountains &amp; water</p>
+        <h2 id="landscape-title">The lake between<br>the hills.</h2>
         <p>Shivsagar Lake and the Sahyadri ranges set the scene for every stay.</p>
       </div>
+      <svg class="landscape-edge" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 49Q190 66 370 39T720 30Q900 49 1060 22T1440 25V70H0Z"/></svg>
     </div>
-    <div class="landscape-ridge" aria-hidden="true"><svg><use href="#mountain"></use></svg></div>
   </section>
-  <section class="stay section-pad" id="stay" aria-label="Stay">
+  <section class="stay section-pad" id="stay" aria-labelledby="stay-heading">
     <div class="wrap">
-      <div class="section-heading"><div><h2>Find your place in the hills.</h2></div><svg class="heading-sprig" aria-hidden="true"><use href="#botanical"></use></svg></div>
+      <div class="section-heading"><div><p class="section-label"><span>04</span> The stay</p><h2 id="stay-heading">Rooms with a sense of place.</h2></div></div>
       <div class="stay-layout">
-        <figure class="stay-photo"><img id="stay-image" src="assets/images/room-opt.webp" alt="Deluxe room at Shivshrushti" loading="lazy"><figcaption id="stay-caption">Deluxe Room</figcaption></figure>
+        <div class="stay-images">
+          <figure class="stay-photo"><img id="stay-image" src="assets/images/room-opt.webp" alt="Deluxe room at Shivshrushti" loading="lazy"><figcaption id="stay-caption">Deluxe Room</figcaption></figure>
+          <figure class="stay-inset"><img src="assets/images/room-view-opt.webp" alt="Balcony view at Shivshrushti" loading="lazy"><figcaption>View from the retreat</figcaption></figure>
+        </div>
         <div class="stay-panel">
           <div class="tab-list" id="stay-tabs" role="tablist" aria-label="Room categories"></div>
           <div id="stay-detail" class="tab-detail" role="tabpanel">
             <h3 id="stay-title">Deluxe Room</h3>
-            <p id="stay-description">A restful room with a balcony to enjoy the hillside setting.</p>
-            <p class="facility" id="stay-facility">Balcony</p>
-            <button class="text-link" id="room-more">Explore room <span aria-hidden="true">↗</span></button>
+            <p id="stay-description"></p>
+            <p class="facility" id="stay-facility"></p>
+            <a class="text-link" id="room-more" target="_blank" rel="noopener">View room details ↗</a>
           </div>
         </div>
       </div>
     </div>
   </section>
-  <section class="experiences section-pad" id="experiences" aria-label="Experiences">
+  <section class="experiences section-pad" id="experiences" aria-labelledby="experience-heading">
     <div class="wrap">
-      <div class="experience-heading"><h2>More than just a stay.</h2><svg class="boat-art" aria-hidden="true"><use href="#boat"></use></svg></div>
+      <div class="experience-heading"><div><p class="section-label light"><span>05</span> On the water &amp; beyond</p><h2 id="experience-heading">Follow the water.</h2></div><svg class="boat-art" aria-hidden="true"><use href="#boat"></use></svg></div>
       <div class="experience-layout">
-        <div class="experience-menu" id="activity-tabs" role="tablist" aria-label="Activities" aria-orientation="vertical"></div>
+        <div class="experience-menu" id="activity-tabs" role="tablist" aria-label="Activities"></div>
         <div class="experience-feature" id="activity-detail" role="tabpanel">
           <div class="activity-visual" id="activity-visual">
-            <img id="activity-image" src="assets/images/kayaking-opt.webp" alt="Kayaking on the water at Shivshrushti" loading="lazy">
+            <img id="activity-image" src="assets/images/kayaking-opt.webp" alt="Kayaking at Shivshrushti" loading="lazy">
             <svg id="activity-art" aria-hidden="true" hidden><use href="#boat"></use></svg>
+            <span class="activity-image-note" id="activity-image-note" hidden>Lake photograph · activity illustration</span>
           </div>
-          <div class="activity-caption"><div><h3 id="activity-title">Kayaking</h3><p id="activity-description">Take to the water and enjoy the lake from a new perspective.</p></div><button class="round-button" id="activity-more" aria-label="Explore selected activity">↗</button></div>
+          <div class="activity-caption"><div><h3 id="activity-title">Kayaking</h3><p id="activity-description"></p></div><button class="text-link" id="activity-more">Explore activity ↗</button></div>
         </div>
       </div>
     </div>
   </section>
-  <section class="dining section-pad" id="dining" aria-label="Food and dining">
+  <section class="dining section-pad" id="dining" aria-labelledby="dining-heading">
     <div class="wrap dining-layout">
       <div class="dining-photo"><img src="assets/images/thali-opt.webp" alt="An illustrative Maharashtrian thali" loading="lazy"><span>Illustrative food photograph</span></div>
       <div class="dining-copy">
-        <h2>A taste of<br>Maharashtra.</h2>
-        <p>Gather over traditional Maharashtrian-style meals, with vegetarian and non-vegetarian options. From breakfast to evening snacks, ask the property about dining arrangements for your stay.</p>
-        <button class="text-link" data-book>Enquire about your stay <span aria-hidden="true">↗</span></button>
-        <svg class="dining-sprig" aria-hidden="true"><use href="#botanical"></use></svg>
+        <p class="section-label"><span>06</span> Dining</p>
+        <h2 id="dining-heading">A taste of<br>Maharashtra.</h2>
+        <p>Gather over traditional Maharashtrian-style meals, with vegetarian and non-vegetarian options. Ask the property about dining arrangements for your stay.</p>
+        <button class="text-link" data-book>Enquire about your stay ↗</button>
       </div>
     </div>
   </section>
-  <section class="explore section-pad" id="explore" aria-label="Explore Tapola">
+  <section class="explore section-pad" id="explore" aria-labelledby="explore-heading">
     <div class="wrap">
-      <h2>Beyond the stay.</h2>
+      <p class="section-label"><span>07</span> Explore Tapola</p>
+      <h2 id="explore-heading">Beyond the stay.</h2>
       <div class="explore-layout">
-        <div class="map-art" aria-label="Illustrated, schematic map of places around Tapola">
+        <div class="map-art" aria-label="Illustrated destination guide, not to scale">
+          <div class="map-canvas">
           <svg viewBox="0 0 600 390" role="img" aria-label="Illustrated hills and lake, not to scale">
-            <defs><pattern id="map-water" width="26" height="13" patternUnits="userSpaceOnUse"><path d="M0 7q6-4 13 0t13 0" fill="none" stroke="currentColor" opacity=".35"/></pattern></defs>
+            <defs><g id="map-tree" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0v-9m0 3-4-4m4 3 4-4M-7-8q-3-5 2-7 3-5 7-1 6-1 7 4 1 5-5 5-5 3-11-1Z"/></g><pattern id="map-water" width="26" height="13" patternUnits="userSpaceOnUse"><path d="M0 7q6-4 13 0t13 0" fill="none" stroke="currentColor" opacity=".35"/></pattern></defs>
             <g class="map-contours" fill="none" stroke-width="1.1">
               <path d="M-20 45Q40 10 100 35T210 30T340 24T460 31T620 10M-20 58Q40 23 100 48T210 43T340 37T460 44T620 23M-20 71Q40 36 100 61T210 56T340 50T460 57T620 36M-20 84Q40 49 100 74T210 69T340 63T460 70T620 49"/>
               <path d="M-30 195q70-80 139-44t105-10q36-42 88-39M-30 208q70-80 139-44t105-10q36-42 88-39M-30 221q70-80 139-44t105-10q36-42 88-39M-30 234q70-80 139-44t105-10q36-42 88-39"/>
@@ -199,21 +230,39 @@
             <path class="map-lake" d="M329 55c-34 32-23 62-46 85-19 20-48 17-62 37-12 18 15 33 13 50-2 23-43 38-56 63 29-14 59-20 81-43 22-24 15-41 38-54 18-10 39-14 49-38 8-20 1-42 21-61 10-12 25-27 27-50-15 16-40 31-65 35Z"/>
             <path fill="url(#map-water)" d="M329 55c-34 32-23 62-46 85-19 20-48 17-62 37-12 18 15 33 13 50-2 23-43 38-56 63 29-14 59-20 81-43 22-24 15-41 38-54 18-10 39-14 49-38 8-20 1-42 21-61 10-12 25-27 27-50-15 16-40 31-65 35Z"/>
             <path class="map-route" d="M95 251q60 12 99-31t65-49q62-20 105-49t119-21" fill="none" stroke-width="2" stroke-dasharray="5 6"/>
-            <g class="map-mountains" fill="none" stroke-width="1.7" stroke-linejoin="round"><path d="m42 138 20-27 14 17 18-30 26 37m-60 1 17-9 17 9 16-13m326 88 24-32 16 20 20-31 32 44m-70-1 17-12 17 11 19-16"/></g>
-            <g class="map-compass" transform="translate(538 42)"><path d="M0-17 5 0 0 18-5 0Z" fill="none" stroke="currentColor"/><path d="M0-17 0 0-5 0Z" fill="currentColor"/><text x="0" y="-23" text-anchor="middle" font-size="10" fill="currentColor">N</text></g>
-            <g class="map-pins" fill="currentColor"><circle cx="110" cy="246" r="11"/><circle cx="194" cy="220" r="11"/><circle cx="259" cy="171" r="11"/><circle cx="364" cy="122" r="11"/><circle cx="483" cy="101" r="11"/></g>
-            <g class="map-pin-numbers" text-anchor="middle" dominant-baseline="central" font-size="11"><text x="110" y="246">1</text><text x="194" y="220">2</text><text x="259" y="171">3</text><text x="364" y="122">4</text><text x="483" y="101">5</text></g>
+            <g class="map-mountains" fill="none" stroke-width="1.7" stroke-linejoin="round"><path d="M27 139l20-18 14-3 12-13 23-2 11 13 19 7 19 17m-91-17 21-14 20-2 10 12m-57 17 26-13 19 3 21 10m307 82 18-23 16-6 13-16 29-4 13 14 19 6 23 24m-104-21 21-7 17-12 23-2 15 13m-76 27 24-13 24 1 26 10"/></g>
+            <g class="map-forest" opacity=".64"><use href="#map-tree" transform="translate(28 190) scale(1)"/><use href="#map-tree" transform="translate(43 184) scale(1.2)"/><use href="#map-tree" transform="translate(58 193) scale(0.9)"/><use href="#map-tree" transform="translate(75 177) scale(1.1)"/><use href="#map-tree" transform="translate(90 183) scale(0.8)"/><use href="#map-tree" transform="translate(105 174) scale(0.9)"/><use href="#map-tree" transform="translate(120 184) scale(1.2)"/><use href="#map-tree" transform="translate(143 173) scale(1)"/><use href="#map-tree" transform="translate(165 156) scale(1)"/><use href="#map-tree" transform="translate(177 150) scale(0.8)"/><use href="#map-tree" transform="translate(25 285) scale(1.2)"/><use href="#map-tree" transform="translate(42 278) scale(0.9)"/><use href="#map-tree" transform="translate(58 291) scale(1.1)"/><use href="#map-tree" transform="translate(75 284) scale(0.8)"/><use href="#map-tree" transform="translate(92 299) scale(1)"/><use href="#map-tree" transform="translate(115 290) scale(1.1)"/><use href="#map-tree" transform="translate(135 302) scale(1)"/><use href="#map-tree" transform="translate(151 293) scale(0.9)"/><use href="#map-tree" transform="translate(310 282) scale(1.2)"/><use href="#map-tree" transform="translate(328 270) scale(1)"/><use href="#map-tree" transform="translate(341 284) scale(0.9)"/><use href="#map-tree" transform="translate(356 273) scale(1.2)"/><use href="#map-tree" transform="translate(375 289) scale(1)"/><use href="#map-tree" transform="translate(394 277) scale(0.9)"/><use href="#map-tree" transform="translate(410 286) scale(1.1)"/><use href="#map-tree" transform="translate(451 332) scale(1)"/><use href="#map-tree" transform="translate(466 322) scale(1.2)"/><use href="#map-tree" transform="translate(482 335) scale(0.8)"/><use href="#map-tree" transform="translate(505 321) scale(1)"/><use href="#map-tree" transform="translate(524 332) scale(1.2)"/><use href="#map-tree" transform="translate(548 318) scale(1)"/><use href="#map-tree" transform="translate(563 330) scale(0.9)"/><use href="#map-tree" transform="translate(578 312) scale(1.1)"/><use href="#map-tree" transform="translate(427 83) scale(0.9)"/><use href="#map-tree" transform="translate(442 75) scale(1.2)"/><use href="#map-tree" transform="translate(457 84) scale(0.8)"/><use href="#map-tree" transform="translate(474 70) scale(1)"/><use href="#map-tree" transform="translate(489 80) scale(0.9)"/></g><g class="map-compass" transform="translate(538 42)"><path d="M0-17 5 0 0 18-5 0Z" fill="none" stroke="currentColor"/><path d="M0-17 0 0-5 0Z" fill="currentColor"/><text x="0" y="-23" text-anchor="middle" font-size="10" fill="currentColor">N</text></g>
           </svg>
+
+            <div id="map-markers" class="map-markers"></div>
+          </div>
           <p>Illustrated guide · Not to scale</p>
+          <div class="map-legend" id="map-legend" aria-label="Choose a destination"></div>
         </div>
-        <div class="place-list" id="place-list"></div>
+        <div class="destination-panel" aria-live="polite">
+          <div class="destination-visual" id="destination-visual">
+            <img id="destination-image" src="assets/images/lake-opt.webp" alt="Shivsagar Lake" loading="lazy">
+            <svg id="destination-art" viewBox="0 0 600 400" hidden aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.3" opacity=".45">
+                <path d="M-20 190Q40 105 104 155T220 136T350 123T480 135T620 91M-20 203Q40 118 104 168T220 149T350 136T480 148T620 104M-20 216Q40 131 104 181T220 162T350 149T480 161T620 117M-20 229Q40 144 104 194T220 175T350 162T480 174T620 130"/>
+                <path d="M0 322q75-18 150 0t150 0 150 0 150 0M0 337q75-18 150 0t150 0 150 0 150 0M0 352q75-18 150 0t150 0 150 0 150 0"/>
+              </g>
+              <circle cx="470" cy="72" r="27" fill="none" stroke="currentColor" opacity=".4"/>
+              <use id="destination-symbol" href="#place-lake" x="170" y="112" width="260" height="208"/>
+            </svg>
+            <span id="destination-credit" hidden>Destination illustration</span>
+          </div>
+          <h3 id="destination-title">Shivsagar Lake</h3>
+          <p id="destination-description"></p>
+          <a class="text-link" id="destination-link" target="_blank" rel="noopener">Explore destination ↗</a>
+        </div>
       </div>
-      <div class="journal" id="journal"><div><h3>Planning your visit?</h3></div><button class="text-link" id="journal-open">Read the travel notes <span aria-hidden="true">↗</span></button></div>
+      <div class="journal" id="journal"><div><h3>Planning your visit?</h3></div><button class="text-link" id="journal-open">Read the travel notes ↗</button></div>
     </div>
   </section>
   <section class="gallery section-pad" id="gallery" aria-label="Gallery">
     <div class="wrap">
-      <div class="gallery-heading"><div><h2>Postcards from the retreat.</h2></div><button class="text-link" id="gallery-open">View gallery <span aria-hidden="true">↗</span></button></div>
+      <div class="gallery-heading"><div><p class="section-label"><span>08</span> Memories</p><h2>Postcards from the retreat.</h2></div><button class="text-link" id="gallery-open">View gallery <span aria-hidden="true">↗</span></button></div>
       <div class="gallery-grid" id="gallery-grid">
         <button data-photo="0" aria-label="View garden photograph"><img src="assets/images/view-opt.webp" alt="Garden seating at the retreat" loading="lazy"></button>
         <button data-photo="1" aria-label="View room photograph"><img src="assets/images/room-opt.webp" alt="Deluxe room interior" loading="lazy"></button>

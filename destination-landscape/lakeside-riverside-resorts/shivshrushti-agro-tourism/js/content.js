@@ -16,13 +16,14 @@ window.SHIVSHRUSHTI = {
     { name: "Kayaking", image: "kayaking-opt.webp", description: "Take to the water and enjoy the lake from a new perspective." },
     { name: "Pedal boating", art: "pedal-art", description: "Explore the water at an easy pace in a pedal boat. Ask the property about availability." },
     { name: "Motorboat rides", art: "motor-art", description: "See the lakeside landscape from the water. Enquire about ride timings when you plan your visit." },
+    { name: "Sightseeing & boat safari", art: "motor-art", description: "Discover the Tapola area and ask about boat safari options on the lake." },
     { name: "Swimming pool", image: "pool-view.webp", description: "Take a dip in the pool surrounded by the greenery of the retreat." },
     { name: "Garden", image: "view-opt.webp", description: "Spend a quiet moment in the garden with views of the hills." },
     { name: "Indoor games", art: "games-art", description: "Make time for indoor games with your travel companions. Check current offerings with the property." },
-    { name: "Sightseeing & boat safari", art: "motor-art", description: "Discover the Tapola area and ask about boat safari options on the lake." }
+
   ],
   places: [
-    { name: "Shivsagar Lake", art: "place-lake", description: "Discover the broad waters and green hills of Shivsagar Lake." },
+    { name: "Shivsagar Lake", image: "lake-opt.webp", art: "place-lake", description: "Discover the broad waters and green hills of Shivsagar Lake." },
     { name: "Island Point", art: "place-island", description: "Explore Island Point as part of your Tapola sightseeing plans." },
     { name: "Triveni Sangam", art: "place-river", description: "Include Triveni Sangam in your local discovery route." },
     { name: "Datt Mandir", art: "place-temple", description: "Visit Datt Mandir and take in the area's cultural heritage." },

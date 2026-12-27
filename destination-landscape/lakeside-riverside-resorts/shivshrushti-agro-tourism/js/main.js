@@ -128,11 +128,9 @@
     byId("stay-title").textContent = r.name;
     byId("stay-description").textContent = r.description;
     byId("stay-facility").textContent = r.facility;
+    byId("room-more").href = r.url;
   });
-  byId("room-more").addEventListener("click", e => {
-    const r = data.rooms[room];
-    showDetail("Stay", r.name, r.description + " " + r.facility + ".", r.url, "View official room details", e.currentTarget);
-  });
+
 
   let activity = 0;
   createTabs(byId("activity-tabs"), data.activities, byId("activity-detail"), i => {
@@ -140,10 +138,12 @@
     const a = data.activities[i];
     const img = byId("activity-image");
     const art = byId("activity-art");
-    img.hidden = !a.image;
-    art.toggleAttribute("hidden", !!a.image);
-    if (a.image) { img.src = asset(a.image); img.alt = a.name + " at Shivshrushti"; }
-    else art.querySelector("use").setAttribute("href", "#" + a.art);
+    const isIllustrated = !a.image;
+    img.src = asset(a.image || "lake-opt.webp");
+    img.alt = a.image ? a.name + " at Shivshrushti" : "Shivsagar Lake, regional landscape";
+    art.toggleAttribute("hidden", !isIllustrated);
+    byId("activity-image-note").hidden = !isIllustrated;
+    if (isIllustrated) art.querySelector("use").setAttribute("href", "#" + a.art);
     byId("activity-title").textContent = a.name;
     byId("activity-description").textContent = a.description;
   });
@@ -152,32 +152,46 @@
     showDetail("Experience", a.name, a.description, null, null, e.currentTarget);
   });
 
-  data.places.forEach((place, i) => {
+  const positions = [[110,246],[194,220],[259,171],[364,122],[483,101]];
+  const legends = [];
+  const markers = data.places.map((place, i) => {
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "place-button";
-    const num = document.createElement("span");
-    num.className = "place-number";
-    num.textContent = String(i + 1).padStart(2, "0");
-    const name = document.createElement("span");
-    name.className = "place-name";
-    name.textContent = place.name;
-    const arrow = document.createElement("span");
-    arrow.textContent = "↗";
-    arrow.setAttribute("aria-hidden", "true");
-    const art = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    art.setAttribute("class", "place-art");
-    art.setAttribute("aria-hidden", "true");
-    const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
-    use.setAttribute("href", "#" + place.art);
-    art.append(use);
-    b.append(num, art, name, arrow);
-    b.addEventListener("click", () => {
-      const map = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place.name + " Tapola Maharashtra");
-      showDetail("Explore Tapola", place.name, place.description, map, "Find on Google Maps", b);
-    });
-    byId("place-list").append(b);
+    b.className = "map-marker";
+    b.textContent = String(i + 1).padStart(2, "0");
+    b.setAttribute("aria-label", place.name);
+    b.style.left = (positions[i][0] / 600 * 100) + "%";
+    b.style.top = (positions[i][1] / 390 * 100) + "%";
+    b.addEventListener("click", () => selectPlace(i));
+    const legend = document.createElement("button");
+    legend.type = "button";
+    legend.textContent = String(i + 1).padStart(2, "0") + " · " + place.name;
+    legend.addEventListener("click", () => selectPlace(i));
+    byId("map-legend").append(legend);
+    legends.push(legend);
+    byId("map-markers").append(b);
+    return b;
   });
+  function selectPlace(i) {
+    const place = data.places[i];
+    markers.forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+    legends.forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+    const photo = byId("destination-image");
+    const art = byId("destination-art");
+    photo.hidden = !place.image;
+    art.toggleAttribute("hidden", !!place.image);
+    byId("destination-credit").hidden = !!place.image;
+    if (place.image) { photo.src = asset(place.image); photo.alt = place.name; }
+    else byId("destination-symbol").setAttribute("href", "#" + place.art);
+    byId("destination-title").textContent = place.name;
+    byId("destination-description").textContent = place.description;
+    byId("destination-link").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place.name + " Tapola Maharashtra");
+    const visual = byId("destination-visual");
+    visual.classList.remove("ripple");
+    void visual.offsetWidth;
+    visual.classList.add("ripple");
+  }
+  selectPlace(0);
   byId("journal-open").addEventListener("click", e => {
     showDetail("The Tapola journal", "Planning your visit", "Start with the lake and the hills, then choose time for local sightseeing. Ask the property about activity availability, meal arrangements and check-in before you travel.", "https://shivshrushtiagro.com/", "Visit the property website", e.currentTarget);
   });
@@ -237,4 +251,33 @@
     window.open("https://wa.me/" + data.whatsapp + "?text=" + encodeURIComponent(message), "_blank", "noopener");
   });
   document.querySelector(".official-book").href = data.bookingUrl;
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let pending = false;
+  function updateDepth() {
+    pending = false;
+    const hero = byId("home");
+    const distance = motion.matches ? 0 : Math.min(window.scrollY, hero.offsetHeight);
+    hero.style.setProperty("--depth", Math.min(distance * .13, 54) + "px");
+    const landscape = byId("landscape").querySelector(".landscape-image");
+    const bounds = landscape.getBoundingClientRect();
+    const shift = motion.matches || bounds.bottom < 0 || bounds.top > window.innerHeight
+      ? 0 : Math.max(-26, Math.min(26, (bounds.top + bounds.height / 2 - window.innerHeight / 2) * -.06));
+    landscape.style.setProperty("--landscape-depth", shift + "px");
+  }
+  window.addEventListener("scroll", () => {
+    if (!pending) { pending = true; requestAnimationFrame(updateDepth); }
+  }, { passive: true });
+  motion.addEventListener("change", updateDepth);
+  updateDepth();
+  if ("IntersectionObserver" in window && !motion.matches) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add("seen"); observer.unobserve(entry.target); }
+      });
+    }, { threshold: .12 });
+    document.querySelectorAll(".intro-photo, .stay-images, .dining-photo").forEach(el => {
+      el.classList.add("reveal");
+      observer.observe(el);
+    });
+  }
 })();
