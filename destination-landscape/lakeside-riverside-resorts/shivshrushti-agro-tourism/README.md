@@ -77,3 +77,9 @@ The brand story is available at `/about/`. Its page styles and scroll effects ar
 The contact page is at `/contact/`. The enquiry form validates details in the browser and prepares a WhatsApp message or email. The visitor must send it in the selected application. No enquiry is stored or sent by this static site. For automatic delivery or storage, connect a server endpoint and replace the preparation step in `js/contact.js`.
 
 The phone and address come from the official contact page, the WhatsApp number from its chat link, and the email from the official terms page at https://shivshrushtiagro.com/terms-conditions/.
+
+### Official logo
+
+The header, footer and favicon use the logo published by Shivshrushti on its
+[official website](https://shivshrushtiagro.com/). The original PNG is stored
+locally in `assets/shivshrushti-official-logo.png`.

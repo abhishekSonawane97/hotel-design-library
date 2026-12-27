@@ -24,6 +24,7 @@ def esc(x): return escape(str(x),quote=True)
 def chrome(depth):
  prefix='../'*depth
  def links(s):
+  s=s.replace('src="assets/shivshrushti-official-logo.png"',f'src="{prefix}assets/shivshrushti-official-logo.png"')
   s=s.replace('href="about/index.html"',f'href="{prefix}about/index.html"')
   s=s.replace('href="contact/index.html"',f'href="{prefix}contact/index.html"')
   s=s.replace('href="stay/index.html"',f'href="{prefix}stay/index.html"')
@@ -49,7 +50,7 @@ def page(title,desc,body,depth,canonical,image,structured,article=False):
 <meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(canonical)}"><meta property="og:image" content="{esc(ogimage)}">
-<link rel="icon" href="{p}assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="{p}assets/shivshrushti-official-logo.png" type="image/png">
 <link rel="stylesheet" href="{p}css/fonts.css"><link rel="stylesheet" href="{p}css/styles.css">
 <link rel="stylesheet" href="{p}css/landscape.css"><link rel="stylesheet" href="{p}css/journal.css">
 <script src="{p}js/journal-data.js" defer></script><script src="{p}js/journal.js" defer></script>

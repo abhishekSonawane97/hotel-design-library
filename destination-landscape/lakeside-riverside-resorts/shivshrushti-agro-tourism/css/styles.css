@@ -346,3 +346,27 @@ small { font-size: max(var(--font-size-min), .833333em); }
   .site-header .mobile-nav a { padding: 12px 0; border-bottom: 1px solid var(--faint-rule); }
   .site-header .mobile-nav .button { margin-top: 16px; align-self: start; }
 }
+
+/* Official property logo from shivshrushtiagro.com */
+.brand .official-brand-logo {
+  width: 68px;
+  height: 68px;
+  flex: none;
+  object-fit: contain;
+  padding: 2px;
+  border-radius: 6px;
+  background: var(--white);
+}
+@media (max-width: 680px) {
+  .brand .official-brand-logo { width: 54px; height: 54px; }
+}
+.site-header .brand .official-brand-logo, .site-footer .brand .official-brand-logo {
+  width: 68px;
+  height: 68px;
+}
+@media (max-width: 680px) {
+  .site-header .brand .official-brand-logo, .site-footer .brand .official-brand-logo {
+    width: 54px;
+    height: 54px;
+  }
+}
