@@ -71,3 +71,9 @@ Edit `content/journal.json` and run `python3 scripts/build-journal.py` to regene
 ## About Us
 
 The brand story is available at `/about/`. Its page styles and scroll effects are in `css/about.css` and `js/about.js`. The page uses existing property photos and an original illustration for campfire evenings. The story draws on the property’s public About and package pages.
+
+## Contact Us
+
+The contact page is at `/contact/`. The enquiry form validates details in the browser and prepares a WhatsApp message or email. The visitor must send it in the selected application. No enquiry is stored or sent by this static site. For automatic delivery or storage, connect a server endpoint and replace the preparation step in `js/contact.js`.
+
+The phone and address come from the official contact page, the WhatsApp number from its chat link, and the email from the official terms page at https://shivshrushtiagro.com/terms-conditions/.
