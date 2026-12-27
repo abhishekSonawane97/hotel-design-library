@@ -9,6 +9,9 @@ This category contains independent hotel website concepts shaped by their settin
 
 Serein Coast demonstrates the site structure and interaction flow for a first beach resort website. It includes a reusable onboarding brief, creation plan and notes on how the MoM informs the design.
 
+- `lakeside-riverside-resorts/` — lakeside and riverside stays.
+  - `shivshrushti-agro-tourism/` — Shivshrushti’s Tapola lakeside agro-tourism homepage.
+
 ## Client workflow
 
 Copy `CLIENT_BRIEF_TEMPLATE.md` for each real property and complete it from the approved welcome-call MoM. Replace sample names, narrative, room types and photos with client-approved content. Keep private client answers in an approved private location.

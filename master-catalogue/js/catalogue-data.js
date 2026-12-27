@@ -100,6 +100,17 @@ window.STAYFORM_CATALOGUE = {
   //   previewUrl: '', liveUrl: '', tags: ['Beachfront'], status: 'concept' }
   designs: [
     {
+      id: 'shivshrushti-agro-tourism',
+      name: 'Shivshrushti Agro Tourism',
+      categoryId: 'destination',
+      subcategoryId: 'riverside',
+      previewImage: '../destination-landscape/lakeside-riverside-resorts/shivshrushti-agro-tourism/assets/images/sahyadri.webp',
+      previewUrl: '',
+      liveUrl: '',
+      tags: ['Lakeside', 'Agro tourism', 'Sahyadri'],
+      status: 'concept'
+    },
+    {
       id: 'serein-coast',
       name: 'Serein Coast',
       categoryId: 'destination',

@@ -1,0 +1,40 @@
+# Shivshrushti Agro Tourism
+
+A responsive, single-page website built with plain HTML, CSS and JavaScript. There are no framework, package installation or build requirements.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder for the most consistent font loading.
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Edit
+
+- `index.html` contains the page structure, navigation, original SVG illustrations and static copy.
+- `css/styles.css` contains responsive layouts, design tokens, interaction states and reduced-motion styles.
+- `css/fonts.css` loads the locally hosted typefaces.
+- `js/content.js` contains room, activity, destination, gallery and review content, along with booking and WhatsApp links.
+- `js/main.js` controls navigation, slides, tabs, dialogs, gallery and enquiries.
+- `assets/images/` contains the photographs. Replace files here and update the corresponding content entries as needed.
+
+## Booking
+
+The enquiry form validates dates locally and opens a prefilled WhatsApp message. The official booking link opens the property's existing availability page. The site does not confirm reservations or check live inventory itself.
+
+## Content and image notes
+
+Property photos, room names, review excerpts and contact links were sourced from https://shivshrushtiagro.com/ and its accommodation page. Confirm permission to reuse the property photographs and verify the contact and WhatsApp numbers before publishing. The official site lists a phone number and a separate WhatsApp link.
+
+The opening hills image is a regional landscape photograph, and the lake photograph shows Shivsagar Lake. The dining photograph illustrates Maharashtrian food and is labelled accordingly. Replace these with approved property-specific photography when available. The illustrated Tapola map is schematic and is not suitable for navigation.
+
+- Hills and cloud by Sam0204, https://commons.wikimedia.org/wiki/File:Hills_and_cloud.jpg, CC BY-SA 4.0.
+- Shivasagar by Ameymodak, https://commons.wikimedia.org/wiki/File:Shivasagar.jpg, CC BY-SA 4.0.
+- Homemade Thali, Maharashtrian Thali, https://commons.wikimedia.org/wiki/File:Homemade_Thali,_Maharashtrian_Thali.jpg, CC0.
+- License terms for the first two photographs are at https://creativecommons.org/licenses/by-sa/4.0/. Images have been resized and converted to WebP and may be cropped in the layout. These photographs retain their original licenses.
+- Cormorant Garamond and Manrope are locally hosted under the SIL Open Font License. License files are in `assets/fonts/`.
+
+Only the homepage is implemented. Content is structured to support future overview and detail pages. Room details currently link to the property's official pages, and activity and destination details open in accessible dialogs.
