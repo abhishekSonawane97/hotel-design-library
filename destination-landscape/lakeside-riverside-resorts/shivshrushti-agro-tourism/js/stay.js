@@ -19,7 +19,7 @@
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !menu.hidden) { setMenu(false); toggle.focus(); }
   });
-  window.addEventListener("resize", () => { if (window.innerWidth > 850) setMenu(false); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 1050) setMenu(false); });
 
   document.querySelectorAll("[data-tabs]").forEach(group => {
     const tabs = Array.from(group.querySelectorAll('[role="tab"]'));

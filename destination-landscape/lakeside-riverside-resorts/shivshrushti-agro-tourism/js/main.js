@@ -17,7 +17,7 @@
   toggle.addEventListener("click", () => setMenu(menu.hidden));
   menu.querySelectorAll("a, button").forEach(el => el.addEventListener("click", () => setMenu(false)));
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) { setMenu(false); toggle.focus(); } });
-  window.addEventListener("resize", () => { if (window.innerWidth > 850) setMenu(false); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 1050) setMenu(false); });
   function updateHeader() { header.classList.toggle("scrolled", window.scrollY > 35); }
   window.addEventListener("scroll", updateHeader, { passive: true });
   updateHeader();

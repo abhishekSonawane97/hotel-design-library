@@ -14,7 +14,7 @@
   updateHeader();
   toggle.addEventListener("click", () => setMenu(menu.hidden));
   menu.querySelectorAll("a, button").forEach(el => el.addEventListener("click", () => setMenu(false)));
-  window.addEventListener("resize", () => { if (window.innerWidth > 850) setMenu(false); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 1050) setMenu(false); });
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !menu.hidden) { setMenu(false); toggle.focus(); }
   });

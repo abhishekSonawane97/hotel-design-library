@@ -5,11 +5,11 @@
 .location-hero-image { z-index: -2; object-fit: cover; object-position: center 55%; }
 .location-hero-shade { z-index: -1; background: var(--location-scrim); }
 .location-hero-copy { padding-bottom: clamp(115px, 15vh, 190px); }
-.location-place, .location-index { font: 600 13px/1.4 var(--sans); letter-spacing: .035em; }
+.location-place, .location-index { font: 600 var(--font-size-min)/1.4 var(--sans); letter-spacing: .035em; }
 .location-place { color: var(--gold-light); margin-bottom: 20px; }
 .location-hero h1 { font-size: clamp(66px, 8.1vw, 134px); line-height: .88; letter-spacing: -.06em; max-width: 850px; text-wrap: balance; }
 .location-hero-copy > p:last-child { font-size: clamp(16px, 1.4vw, 21px); margin-top: 24px; max-width: 46ch; }
-.location-hero-bottom { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 15px; border-top: 1px solid var(--light-rule); font-size: 13px; }
+.location-hero-bottom { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 15px; border-top: 1px solid var(--light-rule); font-size: var(--font-size-min); }
 .location-scroll { display: inline-flex; align-items: center; gap: 12px; }
 .location-scroll span { font-size: 23px; }
 .location-scroll:hover { color: var(--gold-light); }
@@ -22,7 +22,7 @@
 .location-discover-copy .button, .location-map-copy .button { margin-top: 26px; border-radius: 30px; }
 .location-discover-photo { padding: 0 0 0 8%; }
 .location-discover-photo img { width: 100%; aspect-ratio: 1.35; border-radius: 42% 42% 3px 3px / 18% 18% 3px 3px; }
-.location-discover-photo figcaption { color: var(--muted); font-size: 13px; margin-top: 9px; }
+.location-discover-photo figcaption { color: var(--muted); font-size: var(--font-size-min); margin-top: 9px; }
 .location-map { background: var(--paper); border-block: 1px solid var(--line); }
 .location-map-grid { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(36px, 6vw, 100px); }
 .location-map-frame { overflow: hidden; border-radius: 18px; background: var(--cream); }
@@ -34,7 +34,7 @@
   .location-hero { min-height: 510px; height: 72svh; }
   .location-hero h1 { font-size: clamp(54px, 12vw, 82px); max-width: 10ch; }
   .location-hero-copy { padding-bottom: 110px; }
-  .location-hero-bottom { bottom: 18px; font-size: 12px; }
+  .location-hero-bottom { bottom: 18px; font-size: var(--font-size-min); }
   .location-discover-grid, .location-map-grid { grid-template-columns: minmax(0,1fr); }
   .location-discover-photo { padding: 0; }
   .location-discover-photo img { aspect-ratio: 1.45; }

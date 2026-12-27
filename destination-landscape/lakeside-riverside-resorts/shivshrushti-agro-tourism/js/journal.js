@@ -17,7 +17,7 @@
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !menu.hidden) { setMenu(false); toggle.focus(); }
   });
-  window.addEventListener("resize", () => { if (window.innerWidth > 850) setMenu(false); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 1050) setMenu(false); });
   const booking = document.getElementById("booking-dialog");
   let trigger;
   document.querySelectorAll("[data-book]").forEach(button => button.addEventListener("click", () => {
