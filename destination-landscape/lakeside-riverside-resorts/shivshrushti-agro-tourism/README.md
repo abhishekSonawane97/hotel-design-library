@@ -58,6 +58,6 @@ Each room page includes a photo slider with touch and keyboard controls, an enla
 
 The property supplies the Super Deluxe photographs at 366 pixels wide. Higher resolution images can be substituted in the room data when available. The booking site calls this category Superior Deluxe Room. Confirm the package and policy details with the property before publishing.
 
-## Location & Gallery
+## Location
 
-The destination page is at `/location/`. Its layout and interactions live in `css/location.css` and `js/location.js`. The page uses the supplied Google Maps embed and links to Google Maps navigation. Gallery photos link directly to their image files without JavaScript. Photo credits are included in the footer.
+The destination page is at `/location/`. Its layout and interactions live in `css/location.css` and `js/location.js`. The page uses the supplied Google Maps embed and links to Google Maps navigation. Photo credits are included in the footer.
