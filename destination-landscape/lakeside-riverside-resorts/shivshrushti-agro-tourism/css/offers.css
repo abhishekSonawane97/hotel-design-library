@@ -1,12 +1,12 @@
 /* Shivshrushti packages — a photographic travel campaign */
 .offers-page {
-  --campaign-cream: #f3eddd;
-  --campaign-paper: #faf4e6;
-  --campaign-rose: #ead8c5;
-  --campaign-clay: #79553e;
-  --campaign-ink: #243b2c;
-  --campaign-gold: #dfbd78;
-  --campaign-line: rgba(91,76,48,.25);
+  --campaign-cream: #F3EEE4;
+  --campaign-paper: #F8F3EA;
+  --campaign-rose: #E5DED1;
+  --campaign-clay: #86543e;
+  --campaign-ink: #303638;
+  --campaign-gold: #BD7658;
+  --campaign-line: rgba(87,71,61,.25);
 }
 .offer-icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .offer-icon { width: 42px; height: 42px; flex: none; }
@@ -34,7 +34,7 @@
 .campaign-hero .button { margin-top: 28px; border-radius: 30px; }
 .campaign-hero a:focus-visible, .adventure-section a:focus-visible { outline-color: var(--gold-light); }
 .hero-collage { position: relative; min-width: 0; aspect-ratio: 1.03; }
-.hero-collage figure { position: absolute; background: var(--campaign-paper); color: var(--campaign-ink); box-shadow: 0 12px 32px rgba(9,24,15,.24); }
+.hero-collage figure { position: absolute; background: var(--campaign-paper); color: var(--campaign-ink); box-shadow: 0 12px 32px rgba(27,53,64,.24); }
 .hero-collage figure img { width: 100%; height: 100%; object-fit: cover; }
 .collage-trail { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--campaign-gold); opacity: .7; }
 .hero-collage .collage-main {
@@ -51,7 +51,7 @@
   position: absolute; right: -2%; top: 37%; width: 23%; aspect-ratio: 1;
   display: flex; align-items: center; justify-content: center; flex-direction: column;
   border: 1px solid var(--campaign-gold); border-radius: 50%; background: var(--campaign-rose);
-  color: var(--campaign-clay); transform: rotate(9deg); box-shadow: 0 5px 16px rgba(9,24,15,.2);
+  color: var(--campaign-clay); transform: rotate(9deg); box-shadow: 0 5px 16px rgba(27,53,64,.2);
 }
 .collage-fire .offer-icon { width: 45%; height: 45%; }
 .collage-fire span { font: 700 clamp(9px,.9vw,13px)/1.1 var(--sans); text-align: center; max-width: 9ch; }
@@ -64,7 +64,7 @@
 .package-visual { position: relative; min-width: 0; padding: 0 10% 12% 0; }
 .package-main-photo img { width: 100%; aspect-ratio: 1.12; border-radius: 45% 45% 3px 3px / 22% 22% 3px 3px; }
 .package-main-photo figcaption { margin-top: 9px; color: var(--campaign-clay); font-size: 13px; }
-.package-inset { position: absolute; right: 0; bottom: 0; width: 40%; padding: 6px; background: var(--campaign-paper); box-shadow: 0 7px 20px rgba(60,42,21,.12); transform: rotate(3deg); }
+.package-inset { position: absolute; right: 0; bottom: 0; width: 40%; padding: 6px; background: var(--campaign-paper); box-shadow: 0 7px 20px rgba(27,53,64,.12); transform: rotate(3deg); }
 .package-inset img { width: 100%; aspect-ratio: 1.25; }
 .package-seal {
   position: absolute; top: 8%; left: -3%; display: grid; justify-items: center; place-content: center;

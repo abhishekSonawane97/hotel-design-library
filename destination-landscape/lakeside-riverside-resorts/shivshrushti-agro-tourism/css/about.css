@@ -1,5 +1,5 @@
 /* Shivshrushti About Us */
-.about-page { --about-wash: linear-gradient(90deg,rgba(16,41,30,.72),rgba(16,41,30,.27) 65%,rgba(16,41,30,.10)),linear-gradient(180deg,rgba(16,41,30,.40),transparent 30%,rgba(16,41,30,.42)); }
+.about-page { --about-wash: linear-gradient(90deg,rgba(27,53,64,.72),rgba(27,53,64,.27) 65%,rgba(27,53,64,.10)),linear-gradient(180deg,rgba(27,53,64,.40),transparent 30%,rgba(27,53,64,.42)); }
 .about-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .about-page .site-header { background: transparent; }
 .about-page .site-header.scrolled, .about-page .site-header.menu-open { background: var(--pine); }

@@ -43,7 +43,7 @@ def page(title,desc,body,depth,canonical,image,structured,article=False):
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#173527">
+<meta name="theme-color" content="#244653">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">

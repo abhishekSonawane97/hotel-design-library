@@ -1,5 +1,5 @@
 /* Shivshrushti contact page */
-.contact-page { --contact-wash: linear-gradient(90deg,rgba(16,41,30,.77),rgba(16,41,30,.25) 68%,rgba(16,41,30,.1)),linear-gradient(180deg,rgba(16,41,30,.42),transparent 30%,rgba(16,41,30,.38)); }
+.contact-page { --contact-wash: linear-gradient(90deg,rgba(27,53,64,.77),rgba(27,53,64,.25) 68%,rgba(27,53,64,.1)),linear-gradient(180deg,rgba(27,53,64,.42),transparent 30%,rgba(27,53,64,.38)); }
 .contact-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .contact-page .site-header { background: transparent; }
 .contact-page .site-header.scrolled, .contact-page .site-header.menu-open { background: var(--pine); }
@@ -39,9 +39,9 @@
 .contact-fields label { display: grid; align-content: start; gap: 6px; font-size: 14px; font-weight: 700; min-width: 0; }
 .contact-fields input, .contact-fields select, .contact-fields textarea { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 5px; padding: 12px; background: var(--white); color: var(--ink); font: 400 16px/1.4 var(--sans); }
 .contact-fields textarea { resize: vertical; }
-.contact-fields [aria-invalid="true"] { border-color: #a33d2b; }
+.contact-fields [aria-invalid="true"] { border-color: #a74732; }
 .field-wide { grid-column: 1 / -1; }
-.field-error { color: #963923; font-size: 12px; font-weight: 600; }
+.field-error { color: #923e2e; font-size: 12px; font-weight: 600; }
 .field-error:empty { display: none; }
 .contact-form-note, .contact-form-status { color: var(--muted); font-size: 13px; margin-top: 14px; }
 .contact-form-status:empty { display: none; }

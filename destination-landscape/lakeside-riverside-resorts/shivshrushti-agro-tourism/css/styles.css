@@ -1,33 +1,33 @@
 /* Hallmark · custom · Shivshrushti landscape linework · v2.0.0 */
 /* Design direction: atmospheric landscape photography with original botanical and contour drawings. */
 :root {
-  --pine: #17382d;
-  --forest: #234b38;
-  --forest-deep: #102b22;
-  --sage: #a7b69a;
-  --cream: #f5f1e8;
-  --paper: #fbf8f0;
-  --earth: #80694f;
-  --gold: #c5a66a;
-  --gold-light: #e3c88f;
-  --lake: #8faead;
-  --ink: #263a30;
-  --muted: #526157;
-  --white: #fffdf6;
-  --line: #d1d2c2;
-  --dark-overlay: rgba(10, 30, 23, .70);
+  --pine: #244653;
+  --forest: #244653;
+  --forest-deep: #1b3540;
+  --sage: #a6bfc0;
+  --cream: #F3EEE4;
+  --paper: #F8F3EA;
+  --earth: #86543e;
+  --gold: #BD7658;
+  --gold-light: #e4b39c;
+  --lake: #54858A;
+  --ink: #303638;
+  --muted: #50595a;
+  --white: #FFF9F0;
+  --line: #d4cbbd;
+  --dark-overlay: rgba(27, 53, 64, .70);
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Manrope", Arial, sans-serif;
   --wrap: 1320px;
   --gutter: clamp(24px, 5.4vw, 88px);
   --ease: cubic-bezier(.2,.65,.3,1);
-  --focus: #234b38;
-  --hero-gradient: linear-gradient(90deg, rgba(13,32,25,.66) 0%, rgba(15,35,27,.30) 48%, rgba(15,35,27,.05) 100%), linear-gradient(180deg, rgba(13,31,24,.52) 0%, transparent 25%, rgba(13,31,24,.10) 52%, rgba(13,31,24,.74) 100%);
-  --landscape-gradient: linear-gradient(90deg, rgba(13,32,25,.72), rgba(13,32,25,.12) 75%), linear-gradient(0deg, rgba(13,32,25,.3), transparent 65%);
-  --mobile-gradient: linear-gradient(180deg, rgba(13,31,24,.5), transparent 27%, rgba(13,31,24,.2) 45%, rgba(13,31,24,.85) 100%);
-  --light-rule: rgba(255,253,246,.38);
-  --soft-rule: rgba(245,241,232,.28);
-  --faint-rule: rgba(245,241,232,.25);
+  --focus: #244653;
+  --hero-gradient: linear-gradient(90deg, rgba(27,53,64,.66) 0%, rgba(27,53,64,.30) 48%, rgba(27,53,64,.05) 100%), linear-gradient(180deg, rgba(27,53,64,.52) 0%, transparent 25%, rgba(27,53,64,.10) 52%, rgba(27,53,64,.74) 100%);
+  --landscape-gradient: linear-gradient(90deg, rgba(27,53,64,.72), rgba(27,53,64,.12) 75%), linear-gradient(0deg, rgba(27,53,64,.3), transparent 65%);
+  --mobile-gradient: linear-gradient(180deg, rgba(27,53,64,.5), transparent 27%, rgba(27,53,64,.2) 45%, rgba(27,53,64,.85) 100%);
+  --light-rule: rgba(243,238,228,.38);
+  --soft-rule: rgba(243,238,228,.28);
+  --faint-rule: rgba(243,238,228,.25);
 }
 html, body { overflow-x: clip; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
@@ -54,8 +54,8 @@ p { max-width: 62ch; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 20px; min-height: 50px; padding: 12px 24px; border: 1px solid transparent; border-radius: 2px; font-size: 14px; font-weight: 700; line-height: 1.3; transition: background .2s var(--ease), color .2s var(--ease), transform .2s var(--ease); }
 .button:hover { transform: translateY(-2px); }
 .button:active { transform: translateY(0); }
-.button-gold { background: var(--gold-light); color: var(--forest-deep); }
-.button-gold:hover { background: var(--cream); }
+.button-gold { background: var(--forest); color: var(--white); }
+.button-gold:hover { background: var(--pine); }
 .button-green { background: var(--forest); color: var(--white); }
 .button-green:hover { background: var(--pine); }
 .text-link { display: inline-flex; align-items: center; gap: 16px; background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 4px; color: var(--forest); font: 700 14px/1.5 var(--sans); width: fit-content; transition: color .2s var(--ease); }
