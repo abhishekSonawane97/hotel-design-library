@@ -128,7 +128,7 @@
     byId("stay-title").textContent = r.name;
     byId("stay-description").textContent = r.description;
     byId("stay-facility").textContent = r.facility;
-    byId("room-more").href = r.url;
+    byId("room-more").href = "stay/" + r.page + "/index.html";
   });
 
 

@@ -41,3 +41,11 @@ The opening hills image is a regional landscape photograph, and the lake photogr
 The hero and landscape use restrained parallax, and image reveals respect reduced-motion preferences. Select the numbered map markers or destination names to change the preview.
 
 Only the homepage is implemented. Content is structured to support future overview and detail pages. Room details currently link to the property's official pages, and activity and destination details open in accessible dialogs.
+
+## Stay and room pages
+
+The Stay page is available at `/stay/`. Its three detail pages are at `/stay/super-deluxe-room/`, `/stay/deluxe-room/` and `/stay/cottage-room/`. Each directory has a static `index.html` so the routes work with a standard static host or the local Python server.
+
+The new pages share `css/stay.css` and `js/stay.js`. Room photos, illustrations and page content are in the HTML and `assets/images/`. The property booking site calls the first category “Superior Deluxe Room”. The Stay page uses the requested “Super Deluxe Room” label and notes the booking name. The source photo for that room is limited to 366 pixels wide.
+
+Package inclusions and activity access are presented as enquiries. Guest excerpts come from the property's website. No individual ratings or guest photographs were available. Confirm photo publication rights and current amenities with the property before publishing.

@@ -8,9 +8,9 @@ window.SHIVSHRUSHTI = {
     { caption: "View from Shivshrushti", credit: "Shivshrushti" }
   ],
   rooms: [
-    { name: "Deluxe Room", image: "room-opt.webp", description: "A comfortable room for resting after a day exploring the lake and hills.", facility: "Balcony available", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=3" },
-    { name: "Superior Deluxe Room", image: "superior.webp", description: "A quiet space with a balcony, made for unhurried mornings at the retreat.", facility: "Balcony, non-AC", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=5" },
-    { name: "Cottage Room", image: "cottage-opt.webp", description: "A cottage-style stay for sharing a few days in the hills with family or friends.", facility: "Quadruple room", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=1" }
+    { name: "Deluxe Room", page: "deluxe-room", image: "room-opt.webp", description: "A comfortable room for resting after a day exploring the lake and hills.", facility: "Balcony available", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=3" },
+    { name: "Superior Deluxe Room", page: "super-deluxe-room", image: "superior.webp", description: "A quiet space with a balcony, made for unhurried mornings at the retreat.", facility: "Balcony, non-AC", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=5" },
+    { name: "Cottage Room", page: "cottage-room", image: "cottage-opt.webp", description: "A cottage-style stay for sharing a few days in the hills with family or friends.", facility: "Quadruple room", url: "https://shivshrushtiagro.com/accommodations/?view=roomdetails&roomid=1" }
   ],
   activities: [
     { name: "Kayaking", image: "kayaking-opt.webp", description: "Take to the water and enjoy the lake from a new perspective." },
