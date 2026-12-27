@@ -1,6 +1,6 @@
 # Shivshrushti Agro Tourism
 
-A responsive, single-page website built with plain HTML, CSS and JavaScript. There are no framework, package installation or build requirements.
+A responsive, multi-page website built with plain HTML, CSS and JavaScript. There are no framework, package installation or build requirements.
 
 ## Run locally
 
@@ -40,7 +40,7 @@ The opening hills image is a regional landscape photograph, and the lake photogr
 
 The hero and landscape use restrained parallax, and image reveals respect reduced-motion preferences. Select the numbered map markers or destination names to change the preview.
 
-Only the homepage is implemented. Content is structured to support future overview and detail pages. Room details currently link to the property's official pages, and activity and destination details open in accessible dialogs.
+The homepage, Stay overview, room details and Location & Gallery pages are available as static routes.
 
 ## Stay and room pages
 
@@ -57,3 +57,7 @@ All three room routes use the same `js/room-detail.js` component and `css/room-d
 Each room page includes a photo slider with touch and keyboard controls, an enlarged gallery, room specific amenities, package enquiries, policies and links to the other rooms. The booking form includes the room name in its WhatsApp enquiry.
 
 The property supplies the Super Deluxe photographs at 366 pixels wide. Higher resolution images can be substituted in the room data when available. The booking site calls this category Superior Deluxe Room. Confirm the package and policy details with the property before publishing.
+
+## Location & Gallery
+
+The destination page is at `/location/`. Its layout and interactions live in `css/location.css` and `js/location.js`. The page uses the supplied Google Maps embed and links to Google Maps navigation. Gallery photos link directly to their image files without JavaScript. Photo credits are included in the footer.
