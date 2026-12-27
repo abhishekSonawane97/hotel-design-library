@@ -185,7 +185,7 @@ blockquote { font: 500 clamp(34px, 3.8vw, 60px)/1.05 var(--serif); letter-spacin
 .footer-main h3 { font: 700 15px/1.4 var(--sans); margin-bottom: 12px; }
 .footer-main > div > a:not(.brand) { display: block; font-size: 14px; color: var(--sage); margin-top: 8px; }
 .footer-main a:hover, .footer-bottom a:hover { color: var(--gold-light); }
-.footer-art { position: absolute; right: -60px; bottom: -50px; width: 440px; color: var(--sage); opacity: .15; pointer-events: none; }
+.footer-art { position: absolute; right: -30px; bottom: -28px; width: 480px; color: var(--sage); opacity: .38; pointer-events: none; }
 .footer-bottom { border-top: 1px solid var(--faint-rule); padding-block: 16px; display: flex; justify-content: space-between; align-items: start; gap: 16px; font-size: 12px; color: var(--sage); }
 .footer-bottom details { max-width: 650px; }
 .footer-bottom summary { cursor: pointer; }
