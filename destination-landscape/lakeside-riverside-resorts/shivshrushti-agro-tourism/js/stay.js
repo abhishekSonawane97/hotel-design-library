@@ -2,7 +2,14 @@
   "use strict";
   const toggle = document.querySelector(".menu-toggle");
   const menu = document.getElementById("mobile-nav");
+  const header = document.getElementById("site-header");
+  function updateHeader() {
+    header.classList.toggle("scrolled", document.body.classList.contains("detail-page") || window.scrollY > 35);
+  }
+  window.addEventListener("scroll", updateHeader, { passive: true });
+  updateHeader();
   function setMenu(open) {
+    header.classList.toggle("menu-open", open);
     menu.hidden = !open;
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
@@ -12,7 +19,7 @@
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !menu.hidden) { setMenu(false); toggle.focus(); }
   });
-  window.addEventListener("resize", () => { if (window.innerWidth > 1100) setMenu(false); });
+  window.addEventListener("resize", () => { if (window.innerWidth > 850) setMenu(false); });
 
   document.querySelectorAll("[data-tabs]").forEach(group => {
     const tabs = Array.from(group.querySelectorAll('[role="tab"]'));
