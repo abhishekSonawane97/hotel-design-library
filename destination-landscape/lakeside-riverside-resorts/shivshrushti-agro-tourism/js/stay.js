@@ -94,7 +94,8 @@
       return;
     }
     const guests = document.getElementById("guests").value;
-    const message = "Hello Shivshrushti, please share availability and package details for " + checkIn.value + " to " + checkOut.value + " for " + guests + " guests.";
+    const roomName = document.body.dataset.roomName;
+    const message = "Hello Shivshrushti, please share availability and package details" + (roomName ? " for the " + roomName : "") + " for " + checkIn.value + " to " + checkOut.value + " for " + guests + " guests.";
     window.open("https://wa.me/919423359776?text=" + encodeURIComponent(message), "_blank", "noopener");
   });
 
