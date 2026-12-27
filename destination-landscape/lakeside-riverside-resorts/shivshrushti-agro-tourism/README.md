@@ -61,3 +61,9 @@ The property supplies the Super Deluxe photographs at 366 pixels wide. Higher re
 ## Location
 
 The destination page is at `/location/`. Its layout and interactions live in `css/location.css` and `js/location.js`. The page uses the supplied Google Maps embed and links to Google Maps navigation. Photo credits are included in the footer.
+
+## Travel Journal
+
+The journal is available at `/journal/`. Five guides have static pages under `journal/`. Draft topics in `content/journal.json` do not generate public pages. Search and interest filters use the generated published article data.
+
+Edit `content/journal.json` and run `python3 scripts/build-journal.py` to regenerate the journal pages and search data. Set `canonicalBase` to the final production journal URL before deployment. The source links in each guide point to the tourism or property pages used for its content. Regional photos in destination previews are labelled as such.

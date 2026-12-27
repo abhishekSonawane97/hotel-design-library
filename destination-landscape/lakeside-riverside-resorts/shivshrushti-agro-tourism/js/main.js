@@ -192,10 +192,6 @@
     visual.classList.add("ripple");
   }
   selectPlace(0);
-  byId("journal-open").addEventListener("click", e => {
-    showDetail("The Tapola journal", "Planning your visit", "Start with the lake and the hills, then choose time for local sightseeing. Ask the property about activity availability, meal arrangements and check-in before you travel.", "https://shivshrushtiagro.com/", "Visit the property website", e.currentTarget);
-  });
-
   let photo = 0;
   function showPhoto(i) {
     photo = wrap(i, data.photos.length);
