@@ -23,6 +23,7 @@ def esc(x): return escape(str(x),quote=True)
 def chrome(depth):
  prefix='../'*depth
  def links(s):
+  s=s.replace('href="about/index.html"',f'href="{prefix}about/index.html"')
   s=s.replace('href="stay/index.html"',f'href="{prefix}stay/index.html"')
   s=s.replace('href="location/index.html"',f'href="{prefix}location/index.html"')
   s=s.replace('href="index.html#gallery"',f'href="{prefix}index.html#gallery"')

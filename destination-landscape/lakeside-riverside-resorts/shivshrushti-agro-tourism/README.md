@@ -67,3 +67,7 @@ The destination page is at `/location/`. Its layout and interactions live in `cs
 The journal is available at `/journal/`. Five guides have static pages under `journal/`. Draft topics in `content/journal.json` do not generate public pages. Search and interest filters use the generated published article data.
 
 Edit `content/journal.json` and run `python3 scripts/build-journal.py` to regenerate the journal pages and search data. Set `canonicalBase` to the final production journal URL before deployment. The source links in each guide point to the tourism or property pages used for its content. Regional photos in destination previews are labelled as such.
+
+## About Us
+
+The brand story is available at `/about/`. Its page styles and scroll effects are in `css/about.css` and `js/about.js`. The page uses existing property photos and an original illustration for campfire evenings. The story draws on the property’s public About and package pages.
