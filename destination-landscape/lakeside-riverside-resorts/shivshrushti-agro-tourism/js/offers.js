@@ -21,7 +21,9 @@
 
   const booking = document.getElementById("booking-dialog");
   let bookingTrigger;
+  let selectedPackage = "";
   document.querySelectorAll("[data-book]").forEach(button => button.addEventListener("click", () => {
+    selectedPackage = button.dataset.package || "";
     bookingTrigger = button.closest(".mobile-nav") ? toggle : button;
     booking.showModal();
   }));
@@ -57,67 +59,33 @@
       return;
     }
     const guests = document.getElementById("guests").value;
-    const message = "Hello Shivshrushti, please share availability and package details for " + checkIn.value + " to " + checkOut.value + " for " + guests + " guests.";
+    const message = "Hello Shivshrushti, please share availability" + (selectedPackage ? " for Offer " + selectedPackage : " and package details") + " for " + checkIn.value + " to " + checkOut.value + " for " + guests + " guests.";
     window.open("https://wa.me/919423359776?text=" + encodeURIComponent(message), "_blank", "noopener");
   });
 
-  const offers = (window.SHIVSHRUSHTI_OFFERS || []).filter(offer =>
-    offer.title && offer.description && offer.image && offer.alt
-  );
-  const template = document.getElementById("offer-card-template");
-  const list = document.getElementById("offer-list");
-  const empty = document.getElementById("offers-empty");
-  function enquiryUrl(title) {
-    const message = "Hello Shivshrushti, please share details and availability for " + title + ".";
-    return "https://wa.me/919423359776?text=" + encodeURIComponent(message);
-  }
-  function photoUrl(name) { return "../assets/images/" + encodeURIComponent(name); }
-  function addHighlights(container, highlights) {
-    container.replaceChildren();
-    (highlights || []).forEach(text => {
-      const item = document.createElement("li");
-      item.textContent = text;
-      container.append(item);
-    });
-  }
-  function setOptional(element, value) {
-    element.hidden = !value;
-    if (value) element.textContent = value;
-  }
-  if (offers.length) {
-    const featured = offers.find(offer => offer.featured) || offers[0];
-    const photo = document.getElementById("featured-photo");
-    photo.src = photoUrl(featured.image);
-    photo.alt = featured.alt;
-    document.getElementById("featured-caption").textContent = featured.title;
-    document.getElementById("featured-title").textContent = featured.title;
-    document.getElementById("featured-description").textContent = featured.description;
-    const highlights = document.getElementById("featured-highlights");
-    addHighlights(highlights, featured.highlights);
-    highlights.hidden = !highlights.children.length;
-    const details = [featured.duration, featured.price, featured.validity, featured.terms].filter(Boolean);
-    setOptional(document.getElementById("featured-terms"), details.join(" · "));
-    const link = document.getElementById("featured-enquiry");
-    link.href = enquiryUrl(featured.title);
-    link.firstChild.textContent = "Enquire about this offer ";
-    empty.hidden = true;
-    offers.forEach(offer => {
-      const card = template.content.cloneNode(true);
-      const image = card.querySelector(".offer-card-image");
-      image.src = photoUrl(offer.image);
-      image.alt = offer.alt;
-      card.querySelector(".offer-card-title").textContent = offer.title;
-      card.querySelector(".offer-card-description").textContent = offer.description;
-      const items = card.querySelector(".offer-card-inclusions");
-      addHighlights(items, offer.highlights);
-      items.hidden = !items.children.length;
-      setOptional(card.querySelector(".offer-card-duration"), offer.duration);
-      setOptional(card.querySelector(".offer-card-price"), [offer.price, offer.validity].filter(Boolean).join(" · "));
-      const terms = card.querySelector(".offer-card-terms");
-      terms.hidden = !offer.terms;
-      if (offer.terms) terms.querySelector("p").textContent = offer.terms;
-      card.querySelector(".offer-card-enquiry").href = enquiryUrl(offer.title);
-      list.append(card);
+
+  const options = Array.from(document.querySelectorAll("[data-select]"));
+  const details = document.getElementById("selected-details");
+  const enquiry = document.getElementById("selected-enquiry");
+  options.forEach(option => option.addEventListener("click", () => {
+    const number = option.dataset.select;
+    options.forEach(item => item.setAttribute("aria-pressed", String(item === option)));
+    details.href = "#offer-" + number;
+    details.firstChild.textContent = "View Offer " + number + " details ";
+    enquiry.dataset.package = number;
+    enquiry.firstChild.textContent = "Enquire about Offer " + number + " ";
+  }));
+
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    }), { threshold: .08 });
+    document.querySelectorAll(".campaign-section-head, .package-visual, .together-photos, .adventure-photos, .moments-photos").forEach(el => {
+      el.classList.add("campaign-reveal");
+      observer.observe(el);
     });
   }
 })();
