@@ -48,4 +48,4 @@ The Stay page is available at `/stay/`. Its three detail pages are at `/stay/sup
 
 The new pages share `css/stay.css` and `js/stay.js`. Room photos, illustrations and page content are in the HTML and `assets/images/`. The property booking site calls the first category “Superior Deluxe Room”. The Stay page uses the requested “Super Deluxe Room” label and notes the booking name. The source photo for that room is limited to 366 pixels wide.
 
-Package inclusions and activity access are presented as enquiries. Guest excerpts come from the property's website. No individual ratings or guest photographs were available. Confirm photo publication rights and current amenities with the property before publishing.
+Package inclusions and activity access are presented as enquiries. The Stay page uses a full width balcony banner and omits guest reviews. Confirm photo publication rights and current amenities with the property before publishing.

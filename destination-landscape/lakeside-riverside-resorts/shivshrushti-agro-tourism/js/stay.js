@@ -49,18 +49,6 @@
     });
   });
 
-  document.querySelectorAll("[data-reviews]").forEach(reader => {
-    const slides = Array.from(reader.querySelectorAll(".review-slide"));
-    let current = 0;
-    function show(index) {
-      current = (index + slides.length) % slides.length;
-      slides.forEach((slide, i) => { slide.hidden = i !== current; });
-      reader.querySelector("[data-review-count]").textContent = (current + 1) + " / " + slides.length;
-    }
-    reader.querySelector("[data-prev]").addEventListener("click", () => show(current - 1));
-    reader.querySelector("[data-next]").addEventListener("click", () => show(current + 1));
-  });
-
   const dialog = document.getElementById("booking-dialog");
   let trigger;
   document.querySelectorAll("[data-book]").forEach(button => button.addEventListener("click", () => {
