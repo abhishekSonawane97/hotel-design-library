@@ -98,6 +98,6 @@
       entry.target.animate([{ opacity: .75, transform: "translateY(8px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 480, easing: "ease-out" });
       reveal.unobserve(entry.target);
     }), { threshold: .15 });
-    document.querySelectorAll(".contact-details-grid, .contact-chat-grid, .contact-map-grid, .contact-travel-links").forEach(el => reveal.observe(el));
+    document.querySelectorAll(".contact-details-grid, .contact-map-grid, .contact-travel-links").forEach(el => reveal.observe(el));
   }
 })();

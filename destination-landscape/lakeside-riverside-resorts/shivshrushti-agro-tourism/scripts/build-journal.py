@@ -101,7 +101,7 @@ body=f'''
  <div class="wrap journal-hero-layout"><div class="journal-hero-copy">
   <p class="journal-kicker">Shivshrushti Travel Journal</p>
   <h1>Discover Tapola.<br>Plan Your Escape.</h1>
-  <p>Travel guides, local experiences and everything you need to plan an unforgettable trip to Tapola.</p>
+ 
   <form class="journal-search" role="search" id="journal-search"><label class="sr-only" for="article-query">Search articles</label><input id="article-query" type="search" placeholder="Search guides and destinations"><button type="submit">Search <span aria-hidden="true">↗</span></button></form>
  </div>
  <a class="hero-feature" href="{articles[0]['slug']}/index.html"><img src="../assets/images/deluxe-balcony.webp" alt="View from a Shivshrushti balcony"><span><small>Featured guide</small><strong>{esc(articles[0]['title'])}</strong><em>Read guide ↗</em></span></a></div>
@@ -151,7 +151,7 @@ for a in articles:
  embed='https://maps.google.com/maps?q='+quote(a['mapQuery'])+'&output=embed'
  articlebody=f'''<article>
  <div class="wrap journal-article-heading">{breadcrumbs(a,'../../')}
- <p class="journal-kicker">{esc(a['category'])}</p><h1>{esc(a['title'])}</h1><p class="journal-deck">{esc(a['excerpt'])}</p>
+ <p class="journal-kicker">{esc(a['category'])}</p><h1>{esc(a['title'])}</h1>
  <p class="journal-meta"><time datetime="{a['date']}">{a['displayDate']}</time><span>{minutes} min read</span></p></div>
  <figure class="journal-article-hero"><img src="../../assets/images/{esc(a['image'])}" alt="{esc(a['alt'])}" fetchpriority="high"></figure>
  <div class="wrap journal-reading-layout">

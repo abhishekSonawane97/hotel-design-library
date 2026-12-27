@@ -370,3 +370,19 @@ small { font-size: max(var(--font-size-min), .833333em); }
     height: 54px;
   }
 }
+
+/* Transparent official logo and stacked footer identity */
+.site-header .brand .official-brand-logo {
+  width: 108px; height: 90px; padding: 0; background: transparent; border-radius: 0;
+}
+.site-footer .brand .official-brand-logo {
+  width: 112px; height: 94px; padding: 0; background: transparent; border-radius: 0;
+}
+.footer-brand-name { display: block; margin-top: 12px; font: 600 clamp(24px, 2.2vw, 34px)/1 var(--serif); }
+.footer-brand-description { display: block; margin-top: 4px; color: var(--sage); font-size: var(--font-size-min); }
+.footer-main > div > p { margin-top: 14px; }
+.footer-contact-link svg { width: 26px; height: 26px; }
+@media (max-width: 680px) {
+  .site-header .brand .official-brand-logo { width: 82px; height: 70px; }
+  .site-footer .brand .official-brand-logo { width: 94px; height: 80px; }
+}

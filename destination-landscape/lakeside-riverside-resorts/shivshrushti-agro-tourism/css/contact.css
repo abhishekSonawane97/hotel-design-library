@@ -99,3 +99,4 @@
  .contact-page *, .contact-page *::before, .contact-page *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 .contact-fields textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.enquiry-whatsapp { margin-top: 22px; border-radius: 30px; }
