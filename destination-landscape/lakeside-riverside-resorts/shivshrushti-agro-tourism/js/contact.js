@@ -92,18 +92,6 @@
     status.textContent = "Enquiry prepared. Choose WhatsApp or email below to send it.";
     document.getElementById("send-whatsapp").focus();
   });
-  if ("IntersectionObserver" in window) {
-    const blocked = new Set();
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) blocked.add(entry.target);
-        else blocked.delete(entry.target);
-      });
-      document.body.classList.toggle("chat-context", blocked.size > 0);
-    });
-    observer.observe(document.getElementById("enquiry"));
-    observer.observe(document.querySelector(".site-footer"));
-  }
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const reveal = new IntersectionObserver(entries => entries.forEach(entry => {
       if (!entry.isIntersecting) return;

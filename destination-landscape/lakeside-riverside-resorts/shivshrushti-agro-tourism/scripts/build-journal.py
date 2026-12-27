@@ -19,6 +19,7 @@ sprite=extract(r'<svg class="sprite".*?</svg>')
 header=extract(r'<header class="site-header".*?</header>')
 footer=extract(r'<footer class="site-footer".*?</footer>')
 booking=extract(r'<dialog id="booking-dialog".*?</dialog>')
+tools=extract(r'<div class="floating-tools".*?</script>')
 def esc(x): return escape(str(x),quote=True)
 def chrome(depth):
  prefix='../'*depth
@@ -59,6 +60,7 @@ def page(title,desc,body,depth,canonical,image,structured,article=False):
 <main id="main">{body}</main>
 {f}
 {booking}
+{tools}
 </body></html>'''
 def breadcrumbs(a=None,prefix=''):
  items=[('Home',prefix+'index.html'),('Travel Journal',prefix+'journal/index.html' if a else '')]

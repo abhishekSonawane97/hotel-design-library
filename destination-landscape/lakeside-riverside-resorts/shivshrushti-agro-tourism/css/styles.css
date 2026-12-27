@@ -294,3 +294,30 @@ button:disabled, input:disabled, select:disabled { opacity: .55; cursor: not-all
 @media (prefers-reduced-motion: reduce) {
   .hero-content, .button-gold:hover::after { animation: none; }
 }
+
+/* Shared social links and quick contact controls */
+.footer-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.social-icon, .floating-action { display: inline-grid; place-items: center; flex: none; text-decoration: none; }
+.social-icon { width: 40px; height: 40px; border-radius: 50%; color: var(--forest-deep); background: var(--cream); transition: background .2s var(--ease), color .2s var(--ease); }
+.social-icon svg, .floating-action svg { width: 22px; height: 22px; }
+.site-footer .social-facebook:hover, .site-footer .social-facebook:focus-visible { background: #1877F2; color: white; }
+.site-footer .social-instagram:hover, .site-footer .social-instagram:focus-visible { background: linear-gradient(135deg, #405DE6, #C13584 55%, #F77737); color: white; }
+.site-footer .social-youtube:hover, .site-footer .social-youtube:focus-visible { background: #FF0000; color: white; --icon-cutout: #FF0000; }
+.floating-tools { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 18; display: flex; flex-direction: column; gap: 10px; }
+.floating-action { width: 48px; height: 48px; border: 1px solid transparent; border-radius: 50%; background: var(--forest); color: var(--white); box-shadow: 0 3px 12px rgba(27,53,64,.23); cursor: pointer; transition: background .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease); }
+.floating-whatsapp { background: #18794E; color: white; }
+.floating-whatsapp:hover { background: #11613d; }
+.floating-mail, .floating-mail:hover { background: #FFF9F0; color: var(--forest); }
+.floating-mail:hover { border-color: var(--forest); }
+.floating-top:hover, .floating-top:focus-visible { background: transparent; color: var(--forest); border-color: var(--forest); }
+.floating-action[hidden] { display: none; }
+.floating-action:focus-visible, .social-icon:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
+@media (max-width: 680px) {
+  .floating-tools { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); gap: 8px; }
+  .floating-action { width: 44px; height: 44px; }
+  .site-footer .footer-main { padding-right: 52px; }
+  .site-footer .footer-bottom { padding-right: 52px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .social-icon, .floating-action { transition: none; }
+}
