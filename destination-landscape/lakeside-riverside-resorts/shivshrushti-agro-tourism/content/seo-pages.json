@@ -1,0 +1,77 @@
+{
+  "": {
+    "title": "Shivshrushti Agro Tourism & River Camp | Tapola",
+    "description": "Explore Shivshrushti Agro Tourism & River Camp in Tapola, with lakeside stays, boating, local dining and views of the Sahyadri hills.",
+    "image": "sahyadri.webp"
+  },
+  "stay/": {
+    "title": "Rooms & Stays in Tapola | Shivshrushti Agro Tourism",
+    "description": "Explore Super Deluxe, Deluxe and Cottage rooms at Shivshrushti Agro Tourism in Tapola. Compare stays and enquire about your dates.",
+    "image": "room-view-opt.webp"
+  },
+  "stay/super-deluxe-room/": {
+    "title": "Super Deluxe Room in Tapola | Shivshrushti",
+    "description": "Explore the Super Deluxe Room at Shivshrushti Agro Tourism, including room photographs, balcony views and stay enquiries.",
+    "image": "super-main.webp"
+  },
+  "stay/deluxe-room/": {
+    "title": "Deluxe Room in Tapola | Shivshrushti Agro Tourism",
+    "description": "See the Deluxe Room at Shivshrushti Agro Tourism in Tapola, with interior and balcony photographs and details for stay enquiries.",
+    "image": "deluxe-main.webp"
+  },
+  "stay/cottage-room/": {
+    "title": "Cottage Room in Tapola | Shivshrushti Agro Tourism",
+    "description": "Discover the Cottage Room at Shivshrushti Agro Tourism in Tapola. View its interiors and enquire about a lakeside stay.",
+    "image": "cottage-room.webp"
+  },
+  "location/": {
+    "title": "Location & Directions in Tapola | Shivshrushti",
+    "description": "Find Shivshrushti Agro Tourism & River Camp on Tapola Road in Velapur. Explore the location map and destination photographs.",
+    "image": "lake-opt.webp"
+  },
+  "offers/": {
+    "title": "Stay Packages in Tapola | Shivshrushti Agro Tourism",
+    "description": "Explore Shivshrushti stay packages in Tapola, including the experiences shown for each package. Contact the property to enquire.",
+    "image": "offer-paddle.webp"
+  },
+  "journal/": {
+    "title": "Tapola Travel Journal | Shivshrushti Agro Tourism",
+    "description": "Explore practical Tapola travel guides, routes from Mumbai and Pune, nearby places and trip itineraries in the Shivshrushti Travel Journal.",
+    "image": "lake-opt.webp"
+  },
+  "about/": {
+    "title": "About Shivshrushti Agro Tourism & River Camp",
+    "description": "Learn about Shivshrushti Agro Tourism & River Camp in Tapola, its hospitality, lakeside setting and experiences in the Sahyadri hills.",
+    "image": "deluxe-balcony.webp"
+  },
+  "contact/": {
+    "title": "Contact Shivshrushti Agro Tourism | Tapola",
+    "description": "Contact Shivshrushti Agro Tourism & River Camp in Tapola by phone, WhatsApp or email for stay enquiries and directions.",
+    "image": "view-opt.webp"
+  },
+  "journal/things-to-do-in-tapola/": {
+    "title": "Things to Do in Tapola: Complete Travel Guide | Shivshrushti",
+    "description": "Plan what to do in Tapola, from exploring Shivsagar Lake and water activities to nearby hill-town stops and practical tips for your visit.",
+    "image": "lake-opt.webp"
+  },
+  "journal/how-to-reach-tapola-from-mumbai/": {
+    "title": "How to Reach Tapola from Mumbai | Shivshrushti",
+    "description": "Plan your journey from Mumbai to Tapola with guidance on choosing a route, the final stretch into the hills and what to check before departure.",
+    "image": "deluxe-balcony.webp"
+  },
+  "journal/how-to-reach-tapola-from-pune/": {
+    "title": "How to Reach Tapola from Pune | Shivshrushti",
+    "description": "Explore how to plan a trip from Pune to Tapola, including the destination pin, hill roads, rail considerations and arrival planning.",
+    "image": "sahyadri.webp"
+  },
+  "journal/3-day-tapola-itinerary/": {
+    "title": "A Three-Day Tapola Itinerary | Shivshrushti",
+    "description": "Plan three days around Tapola with a flexible itinerary covering arrival, time by Shivsagar Lake and a visit to Mahabaleshwar.",
+    "image": "view-opt.webp"
+  },
+  "journal/places-to-visit-near-tapola/": {
+    "title": "Places to Visit Near Tapola | Shivshrushti",
+    "description": "Explore places near Tapola including Shivsagar Lake, Mahabaleshwar, Bamnoli and Kaas Plateau, with ideas for ordering your stops.",
+    "image": "offer-paddle.webp"
+  }
+}
