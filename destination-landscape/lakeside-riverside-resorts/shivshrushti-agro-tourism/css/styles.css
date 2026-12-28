@@ -386,3 +386,11 @@ small { font-size: max(var(--font-size-min), .833333em); }
   .site-header .brand .official-brand-logo { width: 82px; height: 70px; }
   .site-footer .brand .official-brand-logo { width: 94px; height: 80px; }
 }
+
+/* Keep footer link destinations clear on hover and keyboard focus. */
+.site-footer a:not(.brand):not(.social-icon):hover,
+.site-footer a:not(.brand):not(.social-icon):focus-visible {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
