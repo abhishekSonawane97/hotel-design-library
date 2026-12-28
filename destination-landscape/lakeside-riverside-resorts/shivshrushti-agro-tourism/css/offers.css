@@ -144,14 +144,6 @@
 .choose-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; margin-top: 24px; }
 .choose-actions .button { border-radius: 30px; }
 .offers-page .desktop-nav [aria-current="page"] { color: var(--gold-light); }
-@media (min-width: 851px) and (max-width: 1100px) {
-  .offers-page .desktop-nav { display: none; }
-  .offers-page .menu-toggle { display: grid; align-content: center; gap: 8px; background: transparent; border: 1px solid currentColor; border-radius: 50%; color: inherit; width: 44px; height: 44px; padding: 12px; }
-  .offers-page .menu-toggle span { height: 1px; width: 100%; background: currentColor; }
-  .offers-page .mobile-nav:not([hidden]) { position: absolute; display: flex; flex-direction: column; top: 100%; left: 0; right: 0; padding: 12px var(--gutter) 24px; background: var(--pine); color: var(--white); }
-  .offers-page .mobile-nav a { padding: 12px 0; border-bottom: 1px solid var(--faint-rule); }
-  .offers-page .mobile-nav .button { margin-top: 16px; align-self: start; }
-}
 @media (max-width: 850px) {
   .campaign-hero-grid { grid-template-columns: minmax(0,1fr); min-height: 0; padding-top: 105px; gap: 8px; }
   .campaign-hero-copy { padding-block: 8px 0; }
